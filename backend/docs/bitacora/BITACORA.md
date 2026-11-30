@@ -1565,3 +1565,10 @@ Docs: `KMV_2.0.md` K2-107.
 Estado: respondido; sin cambios.
 Respuesta: no; lo decide la coordinación (trámite `KMV-MOT` o casilla `Prepare Packages`). Ofrecido un estudio del historial de 2026 para sugerirlo.
 Docs: `KMV_2.0.md` K2-107.
+
+## 2026-11-30 10:55 -05:00 Dato del usuario: los diseñadores los asigna la coordinación de diseño (K2-108)
+
+Estado: propuesto; sin cambios en Smartsheet.
+Dato: la coordinación de proyectos crea proyectos y pide permisos, MOT y paquetes; a los diseñadores los asigna otra coordinadora, la de diseño.
+Propuesta: una vista `DESIGN COORDINATION` sobre la maestra, sólo con `Designers` editable, y un aviso apagado cuando un proyecto recibe su ID sin diseñador.
+Docs: `KMV_2.0.md` K2-108.

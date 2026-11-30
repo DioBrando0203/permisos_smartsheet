@@ -238,6 +238,16 @@ Carpeta `Pruebas/Producto/PROJECT KMV 2.0 - Prototype` (prototipo; todo en Prueb
   - Si algún día lo hacen varias personas: una columna `MOT Owner` en `MOT & Packages` (no en la maestra), con la vista restringida y los avisos por esa columna.
   - Aclaración (pregunta del usuario): la coordinación decide si el proyecto necesita MOT o paquetes y lo pide en su vista. No le escribe a la persona de MOT: el aviso sale solo cuando el servicio crea la fila (AU-32, AU-33). Mientras esos avisos estén apagados, la persona de MOT ve los pedidos nuevos sólo al entrar a su vista.
   - Si el proyecto sabe solo qué necesita (pregunta del usuario): no. Ni el tipo (`KMV-P`, `KMV-Miscellaneous`) ni la categoría (`Task`) marcan que haga falta MOT o paquetes. Lo decide la coordinación: cada MOT es su propio trámite `KMV-MOT` (con su agencia) y cada paquete, la casilla `Prepare Packages`. Ofrecido: estudiar el historial de 2026 (sólo lectura) por si alguna agencia, cliente o categoría siempre los pide, para sugerirlos sin crearlos solos (ADR-B15).
+- K2-108 (2026-11-30, dato del usuario: los diseñadores los asigna otra coordinadora, la de diseño, no la de proyectos; propuesta pendiente):
+  - Hoy `Designers` se asigna en la vista `PROJECTS` de la coordinación de proyectos (VK-13).
+  - La coordinación de diseño no tiene dónde hacerlo: la vista `DESIGN` está restringida por `Designers`, así que no ve los proyectos sin diseñador.
+  - Propuesta: una vista nueva `PROJECT KMV 2.0 - DESIGN COORDINATION` sobre la maestra, filtrada a proyectos y sin restricción por usuario.
+    - Editable: `Designers` y, si corresponde, `Drawing Due Date` y el avance de diseño.
+    - El resto, de sólo lectura.
+    - Se arma con Playwright (`dv_create.js`, `dv_apply.js`).
+  - Propuesta: un aviso `DV | Project Needs Designer` en la maestra, apagado mientras se prueba. Cuando el servicio pone el ID a un proyecto sin `Designers`, avisa a la coordinación de diseño con el enlace a su vista.
+    - Cuando ella asigna, `DV | New Project` (AU-12) ya avisa al diseñador.
+  - Por decidir: si la coordinación de proyectos sigue pudiendo asignar `Designers` en `PROJECTS`, o si eso queda sólo para la de diseño.
 
 ## Mi opinión (Claude)
 
