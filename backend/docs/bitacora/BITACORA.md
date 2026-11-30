@@ -1548,6 +1548,16 @@ El usuario borró `DV | New Records Request` de la maestra (la que el control de
 Pregunta: diferencia entre `DV | New Project` y `DV | New Project (ID assigned)`. Respondida y anotada en AU-13.
 Docs: AUTOMATIZACIONES AU-09 y AU-13 (copiado a Share).
 
+## 2026-11-30 00:32 -05:00 Revisión de la documentación: ¿está todo listo? (pedido del usuario)
+
+Estado: revisado; correcciones de estado hechas; quedan pendientes para producción (lista en K2-102).
+Evidencia: pull de 20 commits de la otra máquina (hasta `c62ae22`); el commit local `efcee9e` se descartó porque RW-32 ya registraba la misma comprobación del token. Revisión automática de los docs: IDs repetidos, archivos citados y frases que quedaron viejas desde que el procesador corre en Railway. 164 pruebas aprobadas y 66 omitidas, ruff y formato correctos.
+Correcciones:
+- AUTOMATIZACIONES: el AU-10 nuevo ("encender las que se puedan") pasó a AU-88, porque AU-10 es `Auto | Default Engineer`; "por borrar" de `DV | New Records Request` cambiado a borrada (AU-09).
+- `KMV_2.0.md`: estados al día al comienzo de K2-81, K2-85b, K2-89, K2-98 y K2-99; nota en K2-85f y K2-96.
+- Mapa MP-61: el servicio corre en Railway, no en la PC Linux.
+Sin corregir, por ser historial: frases de "reiniciar el backend" en REQUERIMIENTOS PEN-48 y PEN-49 y en la hoja 1.0, y las rutas del frontend en AGENTS, que ya avisa que esas referencias son históricas (PEN-55).
+
 ## 2026-11-30 10:05 -05:00 Consulta: cómo funcionan los MOT y los paquetes, y cuándo se asigna a la persona de MOT (K2-107)
 
 Estado: respondido; sin cambios.

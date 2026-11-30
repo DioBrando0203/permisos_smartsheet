@@ -72,7 +72,7 @@ Prioridad de cada una: obligatoria (sin ella se pierde algo que hoy existe), rec
   - Borrado: `DV | New Task Permitting Team` de la maestra (AU-05).
   - Sin borrar: `DV | New Records Request` de la maestra (AU-04). El control de permisos de la sesión bloqueó el borrado. Queda apagada; la borra el usuario en `Automation` > `Manage workflows`, o se reintenta con su permiso. Borrada por el usuario el 2026-11-25.
   - Estado: maestra 9 automatizaciones (encendidas sólo `Default Engineer` y `Default Surveyor`), `Permits` 4, Records 5, `MOT & Packages` 7, `Billing` 2 y `Design Tickets` 1.
-- AU-10 (2026-11-25, pedido del usuario: encender las que se puedan o deban prender):
+- AU-88 (2026-11-25, pedido del usuario: encender las que se puedan o deban prender; numerada AU-10 por error hasta el 2026-11-30, cuando se renumeró porque AU-10 es `Auto | Default Engineer`):
   - Encendidas las 8 que sólo llenan datos y no le escriben a nadie:
     - `Auto | QC IN date` (maestra).
     - `Auto | Revision Request Date` (`Permits`).
@@ -83,7 +83,7 @@ Prioridad de cada una: obligatoria (sin ella se pierde algo que hoy existe), rec
     - Por celda de contacto (le escriben a quien esté asignado en la fila): `DV | New Project`, `DV | New Project (ID assigned)`, `DV | New Task Permitting Team` (`Permits`), `Alert | Permit Needs Revision`, `Alert | Permit Expiring`, `DV | New Records Request` (Records), `Alert | Records Reminder` y `DV | New Design Ticket`.
     - A una persona fija: `AUTO | QC ALERT`, `Alert | QC overdue`, los cuatro avisos de `MOT & Packages` y los dos de `Billing`.
   - `Client | Status Update` queda apagada hasta que la coordinación revise los estados y se haga la prueba con `OT-Others` (AU-08).
-  - Por borrar: `DV | New Records Request` de la maestra (AU-09).
+  - `DV | New Records Request` de la maestra: borrada por el usuario (AU-09).
 
 ## Maestra `PROJECT KMV 2.0 (Prototype)`
 

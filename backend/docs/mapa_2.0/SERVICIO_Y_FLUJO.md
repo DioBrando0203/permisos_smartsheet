@@ -5,7 +5,7 @@ Estado 2026-11-23. Qué hace el servicio con la API de Smartsheet, cómo corre, 
 ## Qué es el servicio
 
 - MP-60: un programa (backend en Python) que habla con Smartsheet por su API con el token de un administrador de la cuenta. Es lo único de la 2.0 que usa la API: las vistas, las fórmulas, los colores y las automatizaciones son de Smartsheet y no la usan.
-- MP-61: dónde corre: hoy en la PC Linux de la oficina, encendido todo el día; más adelante en Railway o AWS (`../KMV_2.0.md` K2-98). Siempre una sola copia: dos a la vez numerarían por separado.
+- MP-61: dónde corre: en Railway desde el 2026-11-24, encendido todo el día, con su propia base de datos (`../DESPLIEGUE_RAILWAY.md`); el procesador de la PC Linux quedó apagado. Siempre una sola copia: dos a la vez numerarían por separado.
 - MP-62: qué guarda aparte: en PostgreSQL, los contadores de IDs, qué ID tiene cada fila, la auditoría de cada escritura y qué conversaciones ya copió a `Obs`. En las hojas no deja nada técnico.
 - MP-63: dónde puede escribir: sólo en hojas del workspace `Pruebas` y sólo con las barreras de escritura encendidas en su configuración (`backend/.env`, donde vive el token).
 
