@@ -237,6 +237,7 @@ Carpeta `Pruebas/Producto/PROJECT KMV 2.0 - Prototype` (prototipo; todo en Prueb
   - Diferencia encontrada: AU-36 (`Alert | MOT Design Completed`) se planeó para avisar a la coordinación, que sigue con el permiso de MOT; la que está armada le avisa a la persona de MOT. Corregirla queda a decisión del usuario.
   - Si algún día lo hacen varias personas: una columna `MOT Owner` en `MOT & Packages` (no en la maestra), con la vista restringida y los avisos por esa columna.
   - Aclaración (pregunta del usuario): la coordinación decide si el proyecto necesita MOT o paquetes y lo pide en su vista. No le escribe a la persona de MOT: el aviso sale solo cuando el servicio crea la fila (AU-32, AU-33). Mientras esos avisos estén apagados, la persona de MOT ve los pedidos nuevos sólo al entrar a su vista.
+  - Si el proyecto sabe solo qué necesita (pregunta del usuario): no. Ni el tipo (`KMV-P`, `KMV-Miscellaneous`) ni la categoría (`Task`) marcan que haga falta MOT o paquetes. Lo decide la coordinación: cada MOT es su propio trámite `KMV-MOT` (con su agencia) y cada paquete, la casilla `Prepare Packages`. Ofrecido: estudiar el historial de 2026 (sólo lectura) por si alguna agencia, cliente o categoría siempre los pide, para sugerirlos sin crearlos solos (ADR-B15).
 
 ## Mi opinión (Claude)
 
