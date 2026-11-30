@@ -225,6 +225,17 @@ Carpeta `Pruebas/Producto/PROJECT KMV 2.0 - Prototype` (prototipo; todo en Prueb
   - Hallazgo: la maestra 2.0 fue limpiada a mano el 2026-11-25 a las 16:52. Quedan `KMV-26-0001` (Crown Castle, 4 trámites) y `KMV-26-0002` (Blue Stream, 2 permisos) y una fila vacía. Se borró también la prueba permanente `KMV-26-0008` (K2-100).
   - Filas de equipo sueltas: `Permits` 4, MOT 4, Records 4, `Billing` 13 y `Design Tickets` 2. Cuentan en las métricas de Records y facturación (DB-31).
   - Siguiente: los dashboards de 2026 y el `HUB 2.0` (DB-30).
+- K2-107 (2026-11-30, pregunta del usuario: cómo funcionan los MOT y los paquetes, y en qué momento se le asigna a la persona de MOT):
+  - No hay columna de asignación: una sola persona hace MOT y paquetes de todos los proyectos (K2-85c). Por eso la vista `MOT & PACKAGES` no se restringe por usuario y sus avisos van a esa persona fija.
+  - "Asignar" es pedir. En ese momento el servicio crea la fila en `MOT & Packages`, registra la fecha de pedido y avisa:
+    - Paquete: la coordinación marca `Prepare Packages` en el proyecto, o en un permiso si el paquete es de ese permiso. Se crea la fila `Package` (AU-30, encendida) y el aviso `DV | New Package` (AU-32, apagado).
+    - MOT: la coordinación crea en `PERMITS` el trámite `KMV-MOT` con su `Parent Project` y su `Agency`. El servicio lo pone bajo el proyecto y crea la fila `MOT` (AU-31, encendida) con el aviso `DV | New MOT` (AU-33, apagado).
+  - Después, en la fila de MOT:
+    - El diseñador de MOT llena `Design MOT QC` y pasa a `5. Design MOT Needs QC`; el aviso a la persona de MOT es AU-34.
+    - La persona de MOT completa `Design MOT Completed`, `Custom MOT`, `TYPICAL MOT` y `5. Design MOT Completed`. El estado y las cantidades vuelven a la maestra.
+  - En la fila de paquete: `Prepare Packages QC` y `Completed`; al llenar `Completed` el estado pasa solo a `3. Packages Completed` (AU-35, encendida).
+  - Diferencia encontrada: AU-36 (`Alert | MOT Design Completed`) se planeó para avisar a la coordinación, que sigue con el permiso de MOT; la que está armada le avisa a la persona de MOT. Corregirla queda a decisión del usuario.
+  - Si algún día lo hacen varias personas: una columna `MOT Owner` en `MOT & Packages` (no en la maestra), con la vista restringida y los avisos por esa columna.
 
 ## Mi opinión (Claude)
 

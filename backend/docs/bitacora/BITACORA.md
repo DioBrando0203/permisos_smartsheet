@@ -1547,3 +1547,10 @@ Estado: anotado.
 El usuario borró `DV | New Records Request` de la maestra (la que el control de permisos no dejó borrar). Comprobado por API: ya no está.
 Pregunta: diferencia entre `DV | New Project` y `DV | New Project (ID assigned)`. Respondida y anotada en AU-13.
 Docs: AUTOMATIZACIONES AU-09 y AU-13 (copiado a Share).
+
+## 2026-11-30 10:05 -05:00 Consulta: cómo funcionan los MOT y los paquetes, y cuándo se asigna a la persona de MOT (K2-107)
+
+Estado: respondido; sin cambios.
+Respuesta: no hay asignación; pedir (casilla de paquetes o trámite `KMV-MOT`) crea la fila, la fecha y el aviso a la persona fija de MOT.
+Diferencia encontrada: `Alert | MOT Design Completed` le avisa a la persona de MOT y no a la coordinación, como planeaba AU-36.
+Docs: `KMV_2.0.md` K2-107.
