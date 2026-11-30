@@ -1554,3 +1554,8 @@ Estado: respondido; sin cambios.
 Respuesta: no hay asignación; pedir (casilla de paquetes o trámite `KMV-MOT`) crea la fila, la fecha y el aviso a la persona fija de MOT.
 Diferencia encontrada: `Alert | MOT Design Completed` le avisa a la persona de MOT y no a la coordinación, como planeaba AU-36.
 Docs: `KMV_2.0.md` K2-107.
+
+## 2026-11-30 10:07 -05:00 Aclaración: la coordinación pide MOT y el aviso a la persona de MOT es automático (K2-107)
+
+Estado: respondido; sin cambios.
+Docs: `KMV_2.0.md` K2-107.

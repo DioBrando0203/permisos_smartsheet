@@ -236,6 +236,7 @@ Carpeta `Pruebas/Producto/PROJECT KMV 2.0 - Prototype` (prototipo; todo en Prueb
   - En la fila de paquete: `Prepare Packages QC` y `Completed`; al llenar `Completed` el estado pasa solo a `3. Packages Completed` (AU-35, encendida).
   - Diferencia encontrada: AU-36 (`Alert | MOT Design Completed`) se planeó para avisar a la coordinación, que sigue con el permiso de MOT; la que está armada le avisa a la persona de MOT. Corregirla queda a decisión del usuario.
   - Si algún día lo hacen varias personas: una columna `MOT Owner` en `MOT & Packages` (no en la maestra), con la vista restringida y los avisos por esa columna.
+  - Aclaración (pregunta del usuario): la coordinación decide si el proyecto necesita MOT o paquetes y lo pide en su vista. No le escribe a la persona de MOT: el aviso sale solo cuando el servicio crea la fila (AU-32, AU-33). Mientras esos avisos estén apagados, la persona de MOT ve los pedidos nuevos sólo al entrar a su vista.
 
 ## Mi opinión (Claude)
 
