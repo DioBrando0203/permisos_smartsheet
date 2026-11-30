@@ -1572,3 +1572,14 @@ Estado: propuesto; sin cambios en Smartsheet.
 Dato: la coordinación de proyectos crea proyectos y pide permisos, MOT y paquetes; a los diseñadores los asigna otra coordinadora, la de diseño.
 Propuesta: una vista `DESIGN COORDINATION` sobre la maestra, sólo con `Designers` editable, y un aviso apagado cuando un proyecto recibe su ID sin diseñador.
 Docs: `KMV_2.0.md` K2-108.
+
+## 2026-11-30 11:40 -05:00 Vista de coordinación de diseño y aviso de proyecto sin diseñador (K2-108)
+
+Estado: hecho; aviso apagado y vista sin compartir, como pidió el usuario.
+Pedido del usuario: avanzar con Playwright; la coordinación de proyectos sigue pudiendo asignar diseñadores; el usuario enciende después las automatizaciones.
+Hecho:
+- Herramienta de navegador: la sesión había vencido y el usuario volvió a entrar.
+- Script nuevo `dv_raw.js` (sólo lectura) para leer la configuración de `PROJECTS`: filtro `Projects` `2065887177428868`.
+- Vista `PROJECT KMV 2.0 - DESIGN COORDINATION` (`528b4eea-d54d-47a4-ad8f-330ffb27d0f9`), creada y configurada; releída y abierta: muestra sólo los proyectos.
+- Aviso `DV | Project Needs Designer` en la maestra, creado apagado con el conector y releído (referencias de columna y enlace correctos).
+Docs: VISTAS VK-00j2 y VK-00w; AUTOMATIZACIONES AU-17; mapa MP-48b; `KMV_2.0.md` K2-108; README de la herramienta (copiados a Share).

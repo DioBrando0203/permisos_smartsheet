@@ -36,6 +36,7 @@ Ejemplo: `curl -s "http://127.0.0.1:9334/run?f=dv_list.js"`.
 - `dv_dump.js` (lectura): configuración de vistas con títulos de columna; `arg = {"ids": ["..."]}`. Sin correos.
 - `dv_create.js` (escribe): crea una vista en blanco sobre una hoja o reporte de Pruebas; `arg = {"source": "<nombre exacto>"}`; se niega si el resultado no está en Pruebas.
 - `dv_rename.js` (escribe): renombra una vista; `arg = {"id", "expect" (nombre actual), "name"}`.
+- `dv_raw.js` (lectura): configuración cruda de una vista (filtro, filas nuevas, comentarios), para copiarla a otra con `dv_apply.js` (`config`); `arg = {"id"}`. Sin accesos.
 - `dv_apply.js` (escribe): nombre, restricción por usuario, ajustes, tabla y panel (con sólo lectura, obligatorios y reglas de `Field Logic`); `arg = {"id", "expect", "name"?, "userColumn"?, "config"?, "table"?, "panel"?, "rules"?, "dry"?}`. Con `"dry": true` sólo muestra lo que mandaría. Relee y devuelve cómo quedó.
 - `cf_read.js` (lectura, `/eval`): reglas del cuadro `Conditional Formatting` abierto, con sus colores.
 - `cf_palette.js` (lectura, `/eval`): colores del menú de colores abierto.

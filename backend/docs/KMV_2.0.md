@@ -247,7 +247,11 @@ Carpeta `Pruebas/Producto/PROJECT KMV 2.0 - Prototype` (prototipo; todo en Prueb
     - Se arma con Playwright (`dv_create.js`, `dv_apply.js`).
   - Propuesta: un aviso `DV | Project Needs Designer` en la maestra, apagado mientras se prueba. Cuando el servicio pone el ID a un proyecto sin `Designers`, avisa a la coordinación de diseño con el enlace a su vista.
     - Cuando ella asigna, `DV | New Project` (AU-12) ya avisa al diseñador.
-  - Por decidir: si la coordinación de proyectos sigue pudiendo asignar `Designers` en `PROJECTS`, o si eso queda sólo para la de diseño.
+  - Decidido por el usuario (2026-11-30): `PROJECTS` sigue pudiendo asignar `Designers`, por si acaso.
+  - Hecho (2026-11-30):
+    - Vista `PROJECT KMV 2.0 - DESIGN COORDINATION` (VISTAS VK-00j2), creada con Playwright y comprobada.
+    - Aviso `DV | Project Needs Designer` (AUTOMATIZACIONES AU-17), creado apagado; lo enciende el usuario.
+  - Falta compartir la vista con la coordinación de diseño.
 
 ## Mi opinión (Claude)
 

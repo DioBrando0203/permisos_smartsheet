@@ -30,7 +30,7 @@ Todas llevan los datos del proyecto copiados y bloqueados, `Linked Tracking` y u
 
 ## Vistas (Dynamic Views) de la 2.0
 
-Nueve vistas, todas sobre su hoja salvo diseño (sobre un reporte). Hoy sólo las ve el dueño, salvo MOT y Records; con quién se comparte cada una lo decide el usuario.
+Diez vistas, todas sobre su hoja salvo diseño (sobre un reporte). Hoy sólo las ve el dueño, salvo MOT y Records; con quién se comparte cada una lo decide el usuario.
 
 - MP-40: `PROJECT KMV 2.0 - PROJECTS` (maestra, filtro `Projects`): la coordinadora crea y edita proyectos. Sin restricción por usuario; permite agregar filas.
 - MP-41: `PROJECT KMV 2.0 - PERMITS` (maestra, filtro `Permits`): la coordinadora crea trámites con `Parent Project` y `Agency`; permite agregar filas.
@@ -41,6 +41,7 @@ Nueve vistas, todas sobre su hoja salvo diseño (sobre un reporte). Hoy sólo la
 - MP-46: `PROJECT KMV 2.0 - BILLING` (`Billing`): facturación ve todo (sin restricción).
 - MP-47: `PROJECT KMV 2.0 - DESIGN TICKETS` (`Design Tickets`): cada `DT Owner` ve los suyos.
 - MP-48: `PROJECT KMV 2.0 - CUSTOMERS` (maestra): cada cliente ve sus proyectos, también los cerrados (restringida por `Client Access`); sólo lectura.
+- MP-48b (2026-11-30): `PROJECT KMV 2.0 - DESIGN COORDINATION` (maestra, filtro `Projects`): la coordinación de diseño asigna `Designers` y sigue el avance del diseño. Sin restricción por usuario; no agrega filas. `PROJECTS` también puede asignar diseñadores.
 - MP-49: la vista vacía `KMV 2.0 | Records` se borró el 2026-11-23 a pedido del usuario: la de Records es MP-45.
 
 ## Reportes (carpeta `PROJECT KMV 2.0 - Prototype/Reports`)
