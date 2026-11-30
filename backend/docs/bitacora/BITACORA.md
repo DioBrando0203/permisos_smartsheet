@@ -1558,6 +1558,12 @@ Correcciones:
 - Mapa MP-61: el servicio corre en Railway, no en la PC Linux.
 Sin corregir, por ser historial: frases de "reiniciar el backend" en REQUERIMIENTOS PEN-48 y PEN-49 y en la hoja 1.0, y las rutas del frontend en AGENTS, que ya avisa que esas referencias son históricas (PEN-55).
 
+## 2026-11-30 00:38 -05:00 K2-85 explicado y dejado pendiente (decisión del usuario)
+
+Estado: pendiente por decisión del usuario.
+Consulta: qué significa "mover la fila cuando un trámite cambia de tipo". Revisado en `childsheets/rules.py` (`plan`): una fila de equipo unida a su trámite se sigue actualizando y devolviendo datos aunque el trámite ya no corresponda a esa hoja; al cambiar de `KMV-Permit` a `KMV-MOT` queda además otra fila en `MOT & Packages`, y las dos devuelven su estado a la misma fila de la maestra. Opciones propuestas: protección chica, mover la fila (HP-08) o sólo la regla de uso. El usuario lo deja pendiente.
+Docs: `KMV_2.0.md` K2-85; mapa MP-92c (regla de uso: cancelar y crear otro, no cambiar el tipo).
+
 ## 2026-11-30 10:05 -05:00 Consulta: cómo funcionan los MOT y los paquetes, y cuándo se asigna a la persona de MOT (K2-107)
 
 Estado: respondido; sin cambios.
