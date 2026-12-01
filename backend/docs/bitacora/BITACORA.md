@@ -1610,7 +1610,7 @@ Hecho:
 - Corregidas líneas viejas: mapa MP-61, MP-63, MP-73 y automatizaciones de HOJAS_Y_PIEZAS; encabezado de AUTOMATIZACIONES_2.0_RESUMEN (28 automatizaciones, 10 encendidas); nombre real quitado de VISTAS.
 Docs: KMV_2.0.md K2-109 y K2-110; README del índice.
 
-## 2026-12-01 11:45 -05:00 Revisión de las vistas que enlaza cada aviso, con la mayoría encendidos (AU-10b)
+## 2026-12-01 11:45 -05:00 Revisión de las vistas que enlaza cada aviso, con la mayoría encendidos (AU-88b)
 
 Estado: hecho, sólo lectura; un cambio pendiente de la confirmación del usuario.
 Pedido del usuario: comprobar que cada aviso lleve la Dynamic View correcta, y hacerlo también con Playwright.
@@ -1619,9 +1619,9 @@ Hecho:
 - Con Playwright (el usuario volvió a iniciar sesión), dv_list.js y dv_dump.js: las 10 vistas existen, con su origen, su restricción por usuario y la cantidad de accesos, sin correos.
 - Correctos todos los enlaces menos dos: AUTO | QC ALERT y Alert | QC overdue enlazan DESIGN, restringida por Designers, y sus destinatarios no figuran allí; les corresponde DESIGN COORDINATION.
 - Advertencias: Client | Status Update está encendida y escribe a cuentas internas puestas como contacto del cliente; casi todas las vistas sólo las tiene el dueño.
-Docs: AUTOMATIZACIONES AU-10b; chatgpt LC-33; mapa HOJAS_Y_PIEZAS; AUTOMATIZACIONES_2.0_RESUMEN.
+Docs: AUTOMATIZACIONES AU-88b; chatgpt LC-33; mapa HOJAS_Y_PIEZAS; AUTOMATIZACIONES_2.0_RESUMEN.
 
-## 2026-12-01 11:48 -05:00 Avisos de QC con la vista DESIGN COORDINATION; procesador revisado para la presentación (AU-10b)
+## 2026-12-01 11:48 -05:00 Avisos de QC con la vista DESIGN COORDINATION; procesador revisado para la presentación (AU-88b)
 
 Estado: hecho.
 Pedido del usuario: "haz lo que debas hacer, hoy se presenta el prototipo".
@@ -1629,16 +1629,16 @@ Hecho:
 - AUTO | QC ALERT y Alert | QC overdue: enlace cambiado de DESIGN a DESIGN COORDINATION con update_workflow. Releídos: el enlace es el nuevo, el resto igual, y siguen encendidos.
 - Client | Status Update queda encendida, como la dejó el usuario.
 - Procesador en Railway: consulta las seis hojas con normalidad. Último error: 16:37 UTC, "una hoja cambió durante la lectura" (el usuario encendía automatizaciones); la vuelta siguiente salió bien.
-Docs: AUTOMATIZACIONES AU-10b; chatgpt LC-33.
+Docs: AUTOMATIZACIONES AU-88b; chatgpt LC-33.
 
-## 2026-12-01 11:50 -05:00 Encendidas las 7 automatizaciones que faltaban (AU-10b)
+## 2026-12-01 11:50 -05:00 Encendidas las 7 automatizaciones que faltaban (AU-88b)
 
 Estado: hecho.
 Pedido del usuario: "si faltan activar automatizaciones, actívalas".
 Hecho: con el conector, enable_workflow de DV | New Package, DV | New MOT, Alert | MOT Needs QC, Alert | MOT Design Completed, Alert | Records Reminder, Alert | Ready to send invoice y Alert | Sent without payment (weekly). La de factura lista falló una vez por un corte de conexión; se comprobó que seguía apagada y se reintentó. Releídas las seis hojas: las 28 encendidas.
-Docs: AUTOMATIZACIONES AU-10b; chatgpt LC-33; mapa HOJAS_Y_PIEZAS; AUTOMATIZACIONES_2.0_RESUMEN.
+Docs: AUTOMATIZACIONES AU-88b; chatgpt LC-33; mapa HOJAS_Y_PIEZAS; AUTOMATIZACIONES_2.0_RESUMEN.
 
-## 2026-12-01 11:57 -05:00 Demoras de QC y del proyecto en DESIGN COORDINATION; QC ALERT y QC IN date no son duplicados (VK-00j2, AU-10b)
+## 2026-12-01 11:57 -05:00 Demoras de QC y del proyecto en DESIGN COORDINATION; QC ALERT y QC IN date no son duplicados (VK-00j2, AU-88b)
 
 Estado: hecho.
 Pedido del usuario: mostrar en DESIGN COORDINATION cuánto se demora el QC y el proyecto en general; revisar si AUTO | QC ALERT y Auto | QC IN date son lo mismo y borrar uno.
@@ -1646,7 +1646,7 @@ Hecho:
 - Con Playwright (dv_apply.js): en la tabla, Project # Days, QC IN y QC # Days; en el panel, Project # Days y QC # Days de sólo lectura. Releída: lo demás igual.
 - Valores comprobados: KMV-26-0001 tiene 13 días de proyecto y 2 de QC. KMV-26-0002 muestra el texto de la fórmula porque no tiene QC IN.
 - Las dos automatizaciones no son duplicadas: comparten disparador, pero una avisa y la otra pone la fecha. No se borró ninguna.
-Docs: VISTAS VK-00j2; AUTOMATIZACIONES AU-10b.
+Docs: VISTAS VK-00j2; AUTOMATIZACIONES AU-88b.
 
 ## 2026-12-01 12:01 -05:00 QC # Days vacía cuando no hay QC IN (VK-00j2)
 
@@ -1654,3 +1654,17 @@ Estado: hecho.
 Pedido del usuario: "dale", para cambiar el texto que mostraba QC # Days sin fecha de QC.
 Hecho: fórmula de columna de la maestra cambiada por API (comprobado antes que la hoja está en Pruebas). El texto final "Add date QC IN" pasó a vacío; el resto de la fórmula, igual. Releída: título y bloqueo iguales, 79 columnas. Valores: KMV-26-0001 sigue en 2 días; KMV-26-0002 y los trámites, vacíos.
 Docs: VISTAS VK-00j2.
+
+## 2026-12-01 12:41 -05:00 Integrados los commits de la otra máquina; AU-10b renumerado a AU-88b
+
+Estado: hecho; falta el push del usuario.
+Contexto: el push del usuario fue rechazado porque GitHub tenía dos commits de la otra máquina (fac1da9 y 82f8209, sólo docs).
+Hecho:
+- Rebase de los 6 commits locales sobre origin/main.
+- Conflictos resueltos:
+  - MP-61: queda el texto de la otra máquina, que dice lo mismo.
+  - AUTOMATIZACIONES: se conservan las dos partes ("DV | New Records Request" borrada, de la otra máquina, y el registro del 2026-12-01).
+  - Bitácora: en orden de fecha.
+- El registro del 2026-12-01 pasa de AU-10b a AU-88b, porque la otra máquina renumeró AU-10 (el del 2026-11-25) a AU-88.
+- LEEME de ChatGPT: regla MP-92c (tipo equivocado: cancelar y crear otro).
+Docs: AUTOMATIZACIONES AU-88b; chatgpt LC-27 y LC-33; copias de Share al día.

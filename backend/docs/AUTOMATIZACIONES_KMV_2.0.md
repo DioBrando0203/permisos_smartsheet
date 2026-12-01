@@ -84,7 +84,7 @@ Prioridad de cada una: obligatoria (sin ella se pierde algo que hoy existe), rec
     - A una persona fija: `AUTO | QC ALERT`, `Alert | QC overdue`, los cuatro avisos de `MOT & Packages` y los dos de `Billing`.
   - `Client | Status Update` queda apagada hasta que la coordinación revise los estados y se haga la prueba con `OT-Others` (AU-08).
   - `DV | New Records Request` de la maestra: borrada por el usuario (AU-09).
-- AU-10b (2026-12-01, pedido del usuario: comprobar que cada aviso lleve la vista correcta, después de encender la mayoría; sólo lectura, con el conector y con Playwright, `dv_list.js` y `dv_dump.js`):
+- AU-88b (2026-12-01, pedido del usuario: comprobar que cada aviso lleve la vista correcta, después de encender la mayoría; sólo lectura, con el conector y con Playwright, `dv_list.js` y `dv_dump.js`):
   - Estado: 28 automatizaciones, 21 encendidas.
     - Maestra: las 9 encendidas, incluidas `Client | Status Update` y `DV | Project Needs Designer`.
     - `Permits`: las 4 encendidas.

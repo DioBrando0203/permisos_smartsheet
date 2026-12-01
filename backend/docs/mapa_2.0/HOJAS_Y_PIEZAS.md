@@ -52,7 +52,7 @@ Diez vistas, todas sobre su hoja salvo diseño (sobre un reporte). Hoy sólo las
 
 ## Automatizaciones (Smartsheet)
 
-28 en las 6 hojas, todas encendidas desde el 2026-12-01 (`../AUTOMATIZACIONES_KMV_2.0.md` AU-10b). Lista completa en `../AUTOMATIZACIONES_2.0_RESUMEN.md`.
+28 en las 6 hojas, todas encendidas desde el 2026-12-01 (`../AUTOMATIZACIONES_KMV_2.0.md` AU-88b). Lista completa en `../AUTOMATIZACIONES_2.0_RESUMEN.md`.
 
 - MP-53: avisos de asignación (`DV | ...`): llegan a quien recibe un trabajo, con el enlace a su vista: diseñadores, equipo de permisos, persona de MOT y paquetes, Records y `DT Owner`.
 - MP-54: alertas para el ingeniero: QC pendiente, QC demorado más de 1 día, factura lista para enviar y facturas enviadas sin cobrar (lunes).
