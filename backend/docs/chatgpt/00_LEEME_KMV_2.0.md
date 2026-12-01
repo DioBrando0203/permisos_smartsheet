@@ -55,7 +55,7 @@ Estado al 2026-12-01. Este archivo resume lo que existe hoy y manda sobre los de
 - LC-32: consumo de la API de Smartsheet: 300 llamadas por minuto por token. El servicio usa de 14 a 20 sin trabajo y se frena solo en 250 (MP-75).
 - LC-33: automatizaciones: 28 en las seis hojas, 21 encendidas desde el 2026-12-01 (AU-10b).
   - Siguen apagados los cuatro avisos de `MOT & Packages`, `Alert | Records Reminder` y los dos de `Billing`.
-  - Cada aviso enlaza la vista de quien lo recibe. Excepción: los dos avisos de QC enlazan `DESIGN`, que el ingeniero y la coordinación de diseño verían vacía; les corresponde `DESIGN COORDINATION`.
+  - Cada aviso enlaza la vista de quien lo recibe. Los dos avisos de QC, que van al ingeniero y a la coordinación de diseño, enlazan `DESIGN COORDINATION` desde el 2026-12-01.
   - Casi todas las vistas sólo las tiene el dueño: quien recibe un aviso no la puede abrir hasta que se le comparta.
 - LC-34: vistas: las 10 armadas. Con quién se comparte cada una lo decide el usuario; falta compartir `DESIGN COORDINATION` con la coordinación de diseño.
 - LC-35: dashboards: las hojas de métricas 2026 están hechas y comprobadas. Los dashboards en sí y un `HUB 2.0` están pendientes (DB-30). Para 2027 se corre el mismo script con la maestra nueva (DB-20).

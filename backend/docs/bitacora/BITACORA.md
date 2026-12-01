@@ -1620,3 +1620,13 @@ Hecho:
 - Correctos todos los enlaces menos dos: AUTO | QC ALERT y Alert | QC overdue enlazan DESIGN, restringida por Designers, y sus destinatarios no figuran allí; les corresponde DESIGN COORDINATION.
 - Advertencias: Client | Status Update está encendida y escribe a cuentas internas puestas como contacto del cliente; casi todas las vistas sólo las tiene el dueño.
 Docs: AUTOMATIZACIONES AU-10b; chatgpt LC-33; mapa HOJAS_Y_PIEZAS; AUTOMATIZACIONES_2.0_RESUMEN.
+
+## 2026-12-01 11:48 -05:00 Avisos de QC con la vista DESIGN COORDINATION; procesador revisado para la presentación (AU-10b)
+
+Estado: hecho.
+Pedido del usuario: "haz lo que debas hacer, hoy se presenta el prototipo".
+Hecho:
+- AUTO | QC ALERT y Alert | QC overdue: enlace cambiado de DESIGN a DESIGN COORDINATION con update_workflow. Releídos: el enlace es el nuevo, el resto igual, y siguen encendidos.
+- Client | Status Update queda encendida, como la dejó el usuario.
+- Procesador en Railway: consulta las seis hojas con normalidad. Último error: 16:37 UTC, "una hoja cambió durante la lectura" (el usuario encendía automatizaciones); la vuelta siguiente salió bien.
+Docs: AUTOMATIZACIONES AU-10b; chatgpt LC-33.

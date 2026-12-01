@@ -112,7 +112,9 @@ Prioridad de cada una: obligatoria (sin ella se pierde algo que hoy existe), rec
     - `Client | Status Update`: `CUSTOMERS`.
   - Incorrectos: `AUTO | QC ALERT` (al ingeniero y a la coordinación de diseño) y `Alert | QC overdue` (al ingeniero) enlazan `DESIGN`.
     - Esa vista sólo muestra las filas donde quien entra figura en `Designers`, y ninguno de los dos figura allí: la verían vacía.
-    - La vista que les corresponde es `DESIGN COORDINATION`: muestra todos los proyectos sin restricción y permite editar `QC IN` y `QC OUT`. Cambio pendiente de la confirmación del usuario.
+    - La vista que les corresponde es `DESIGN COORDINATION`: muestra todos los proyectos sin restricción y permite editar `QC IN` y `QC OUT`.
+    - Corregido el 2026-12-01 (el usuario: "haz lo que debas hacer, hoy se presenta el prototipo"): los dos enlazan `DESIGN COORDINATION`. Se cambió sólo el enlace del mensaje, con el conector (`update_workflow`); se releyeron después de guardar y siguen encendidos.
+  - `Client | Status Update` queda encendida, como la dejó el usuario: hoy sólo le escribe a cuentas internas de la empresa.
   - Accesos: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `DESIGN`, `PERMITS TEAM`, `BILLING` y `DESIGN TICKETS` sólo los tiene el dueño. `MOT & PACKAGES` tiene 2 personas, `RECORDS` 2 personas y un grupo, y `CUSTOMERS` 1 persona y un grupo. Quien reciba un aviso de una vista no compartida con él verá el enlace, pero no podrá abrirla.
   - Con los datos de prueba, `Client | Status Update` le escribe a las personas de `Client Access` de `CC-Crown Castle` y `BS-Blue Stream`. Son cuentas internas de la empresa, que también están en `Permitting Team`, no del cliente; igual les llegaría cada cambio de estado de prueba.
   - Los avisos por celda de contacto también les llegan a otras personas asignadas en las filas de prueba, no sólo al usuario: diseñadores, equipo de permisos y `Records Owner`.
