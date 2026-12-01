@@ -1599,3 +1599,13 @@ Hecho:
 - Vista `PROJECT KMV 2.0 - DESIGN COORDINATION` (`528b4eea-d54d-47a4-ad8f-330ffb27d0f9`), creada y configurada; releída y abierta: muestra sólo los proyectos.
 - Aviso `DV | Project Needs Designer` en la maestra, creado apagado con el conector y releído (referencias de columna y enlace correctos).
 Docs: VISTAS VK-00j2 y VK-00w; AUTOMATIZACIONES AU-17; mapa MP-48b; `KMV_2.0.md` K2-108; README de la herramienta (copiados a Share).
+
+## 2026-12-01 11:05 -05:00 Consulta Data Shuttle (K2-109) e instrucciones nuevas para el proyecto de ChatGPT (K2-110)
+
+Estado: hecho; sin cambios en Smartsheet.
+Consulta: si Data Shuttle serviría para estos casos. Se leyó la ayuda de Smartsheet. No sirve para la maestra y las hojas de equipo (no arma madres e hijas, no copia conversaciones, no numera). Serviría para cargar Excel externos o para respaldos programados. Decisión del usuario: seguir así.
+Pedido: configuración y archivos nuevos para el proyecto de ChatGPT, porque los anteriores eran del modelo relacional kmv_v4.
+Hecho:
+- chatgpt/INSTRUCCIONES_PROYECTO.md (5 144 caracteres) y chatgpt/00_LEEME_KMV_2.0.md (LC-xx), copiados a Share/chatgpt_kmv_2.0 con los docs de la 2.0, numerados del 00 al 10.
+- Corregidas líneas viejas: mapa MP-61, MP-63, MP-73 y automatizaciones de HOJAS_Y_PIEZAS; encabezado de AUTOMATIZACIONES_2.0_RESUMEN (28 automatizaciones, 10 encendidas); nombre real quitado de VISTAS.
+Docs: KMV_2.0.md K2-109 y K2-110; README del índice.

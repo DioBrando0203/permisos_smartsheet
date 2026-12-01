@@ -7,7 +7,7 @@ Estado 2026-11-23. Qué hace el servicio con la API de Smartsheet, cómo corre, 
 - MP-60: un programa (backend en Python) que habla con Smartsheet por su API con el token de un administrador de la cuenta. Es lo único de la 2.0 que usa la API: las vistas, las fórmulas, los colores y las automatizaciones son de Smartsheet y no la usan.
 - MP-61: dónde corre: en Railway desde el 2026-11-24, encendido todo el día, con su propia base de datos (`../DESPLIEGUE_RAILWAY.md`); el procesador de la PC Linux quedó apagado. Siempre una sola copia: dos a la vez numerarían por separado.
 - MP-62: qué guarda aparte: en PostgreSQL, los contadores de IDs, qué ID tiene cada fila, la auditoría de cada escritura y qué conversaciones ya copió a `Obs`. En las hojas no deja nada técnico.
-- MP-63: dónde puede escribir: sólo en hojas del workspace `Pruebas` y sólo con las barreras de escritura encendidas en su configuración (`backend/.env`, donde vive el token).
+- MP-63: dónde puede escribir: sólo en hojas del workspace `Pruebas` y sólo con las barreras de escritura encendidas en su configuración: las variables del servicio en Railway, con su propio token (`../DESPLIEGUE_RAILWAY.md` RW-32).
 
 ## Qué hace con la API
 
@@ -24,7 +24,7 @@ Estado 2026-11-23. Qué hace el servicio con la API de Smartsheet, cómo corre, 
 ## Cómo corre
 
 - MP-72: mira si la maestra cambió consultando su versión cada 5 segundos; tras 2 minutos sin cambios, cada 30 segundos (noches y horas sin trabajo), y vuelve a 5 con el primer cambio.
-- MP-73: un ciclo corre al menos cada 60 segundos, o antes si algo cambió. Primero el ID Manager (numerar, ordenar, heredar el ID; por tandas, un máximo de filas por ciclo). Después los pasos, en este orden: herencia, Records, `Billing`, metraje, `Permits`, `MOT & Packages`, `Design Tickets`, listas de proyectos, listas de asignación (apagado) y `Obs`.
+- MP-73: un ciclo corre al menos cada 60 segundos, o antes si algo cambió. Primero el ID Manager (numerar, ordenar, heredar el ID; por tandas, un máximo de filas por ciclo). Después los pasos, en este orden: herencia, Records, `Billing`, metraje, `Permits`, `MOT & Packages`, `Design Tickets`, listas de proyectos, listas de asignación (encendido desde el 2026-11-25) y `Obs`.
 - MP-74: cada paso corre como mucho cada 30 segundos y sólo si alguna de sus hojas cambió; igual corre cada 10 minutos por seguridad (`Obs`, cada 2). Si un paso falla, los demás siguen y el fallo queda en el registro.
 - MP-75: consumo de la API: Smartsheet admite 300 llamadas por minuto por token; el servicio se frena solo en 250. Lee cada hoja en un solo pedido. Estimado con la maestra de fin de año: unas 15 por minuto sin trabajo y 30 a 60 en los picos (SPEC-B21).
 - MP-76: cómo ver qué pasa: `GET /api/ids/status` (estado de cada paso y del último ciclo) y `GET /api/ids/logs` (eventos recientes, errores con su detalle y consumo de la API), los dos con el token del ID Manager; también por la consola del servidor. En Railway: `railway logs` o el panel del servicio (cómo leerlos: `../DESPLIEGUE_RAILWAY.md` RW-13b).

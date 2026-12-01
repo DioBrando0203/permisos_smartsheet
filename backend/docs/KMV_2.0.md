@@ -252,6 +252,28 @@ Carpeta `Pruebas/Producto/PROJECT KMV 2.0 - Prototype` (prototipo; todo en Prueb
     - Vista `PROJECT KMV 2.0 - DESIGN COORDINATION` (VISTAS VK-00j2), creada con Playwright y comprobada.
     - Aviso `DV | Project Needs Designer` (AUTOMATIZACIONES AU-17), creado apagado; lo enciende el usuario.
   - Falta compartir la vista con la coordinación de diseño.
+- K2-109 (2026-12-01, pregunta del usuario: si Data Shuttle serviría para estos casos; se leyó la ayuda de Smartsheet, sin tocar nada):
+  - Qué hace:
+    - Sube un Excel o CSV a una hoja, por horario (la ayuda pone de ejemplo cada 15 minutos) o al llegar un adjunto. Puede reemplazar todo, o cruzar por una columna clave para agregar, actualizar y borrar las filas que dejan de cumplir un filtro.
+    - Saca una hoja a Excel o CSV, a Drive, OneDrive o SharePoint, Box o un adjunto de Smartsheet.
+    - La subida pide el plan avanzado (Advanced Work Management) y que un administrador la habilite; no se sabe si la cuenta lo tiene.
+  - No sirve para la maestra y las hojas de equipo:
+    - No arma madres e hijas.
+    - No copia conversaciones, así que `Obs` dejaría de llenarse.
+    - No numera.
+    - No escribe en columnas con fórmula de columna.
+    - Corre cada varios minutos.
+    - De hoja a hoja hacen falta dos pasos.
+  - Tampoco para las filas huérfanas: borra por filtro, no "lo que ya no está en la maestra". Además, el servicio nunca borra.
+  - Tampoco para las métricas: las fórmulas entre hojas ya se actualizan solas.
+  - Serviría para:
+    - Cargar Excel que llegan de afuera (clientes, condados, contabilidad).
+    - Respaldos programados de la maestra y las hojas de equipo a Excel, por ejemplo al cerrar un año.
+  - Decisión del usuario: seguir así por ahora.
+- K2-110 (2026-12-01, pedido del usuario: instrucciones y archivos nuevos para su proyecto de ChatGPT, porque los anteriores eran del modelo relacional `kmv_v4`): en `chatgpt/`.
+  - `INSTRUCCIONES_PROYECTO.md`: el texto para pegar en la configuración del proyecto.
+  - `00_LEEME_KMV_2.0.md`: el estado vigente (LC-xx), que manda sobre los demás archivos.
+  - Se copian a `Share` con los docs de la 2.0, numerados del 00 al 10.
 
 ## Mi opinión (Claude)
 

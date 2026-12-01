@@ -1,5 +1,7 @@
 # Automatizaciones de la KMV 2.0: lista y para qué sirve cada una (AR-xx)
 
+Actualización 2026-12-01: hoy son 28 (se borraron `DV | New Task Permitting Team` y `DV | New Records Request` de la maestra y se creó `DV | Project Needs Designer`, AU-17). Hay 10 encendidas: las que sólo llenan datos, sin correo (`AUTOMATIZACIONES_KMV_2.0.md` AU-10). Las que mandan correo siguen apagadas hasta que el usuario las encienda. Lo que sigue describe el estado del 2026-11-22.
+
 Estado 2026-11-22. Las 29 automatizaciones que existen hoy en las 6 hojas de la carpeta `PROJECT KMV 2.0 - Prototype` (Pruebas), leídas con `get_workflows`. Todas están apagadas: se encienden de a una para probarlas (`AUTOMATIZACIONES_KMV_2.0.md` AU-95). La guía con el detalle y el porqué de cada una es `AUTOMATIZACIONES_KMV_2.0.md` (AU-xx); aquí va el resumen para usar y decidir. Sin nombres de personas: se nombran por su rol.
 
 ## Cómo se agrupan
