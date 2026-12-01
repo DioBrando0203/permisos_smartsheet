@@ -1630,3 +1630,10 @@ Hecho:
 - Client | Status Update queda encendida, como la dejó el usuario.
 - Procesador en Railway: consulta las seis hojas con normalidad. Último error: 16:37 UTC, "una hoja cambió durante la lectura" (el usuario encendía automatizaciones); la vuelta siguiente salió bien.
 Docs: AUTOMATIZACIONES AU-10b; chatgpt LC-33.
+
+## 2026-12-01 11:50 -05:00 Encendidas las 7 automatizaciones que faltaban (AU-10b)
+
+Estado: hecho.
+Pedido del usuario: "si faltan activar automatizaciones, actívalas".
+Hecho: con el conector, enable_workflow de DV | New Package, DV | New MOT, Alert | MOT Needs QC, Alert | MOT Design Completed, Alert | Records Reminder, Alert | Ready to send invoice y Alert | Sent without payment (weekly). La de factura lista falló una vez por un corte de conexión; se comprobó que seguía apagada y se reintentó. Releídas las seis hojas: las 28 encendidas.
+Docs: AUTOMATIZACIONES AU-10b; chatgpt LC-33; mapa HOJAS_Y_PIEZAS; AUTOMATIZACIONES_2.0_RESUMEN.
