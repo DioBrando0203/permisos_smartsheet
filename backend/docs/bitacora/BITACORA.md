@@ -1637,3 +1637,13 @@ Estado: hecho.
 Pedido del usuario: "si faltan activar automatizaciones, actívalas".
 Hecho: con el conector, enable_workflow de DV | New Package, DV | New MOT, Alert | MOT Needs QC, Alert | MOT Design Completed, Alert | Records Reminder, Alert | Ready to send invoice y Alert | Sent without payment (weekly). La de factura lista falló una vez por un corte de conexión; se comprobó que seguía apagada y se reintentó. Releídas las seis hojas: las 28 encendidas.
 Docs: AUTOMATIZACIONES AU-10b; chatgpt LC-33; mapa HOJAS_Y_PIEZAS; AUTOMATIZACIONES_2.0_RESUMEN.
+
+## 2026-12-01 11:57 -05:00 Demoras de QC y del proyecto en DESIGN COORDINATION; QC ALERT y QC IN date no son duplicados (VK-00j2, AU-10b)
+
+Estado: hecho.
+Pedido del usuario: mostrar en DESIGN COORDINATION cuánto se demora el QC y el proyecto en general; revisar si AUTO | QC ALERT y Auto | QC IN date son lo mismo y borrar uno.
+Hecho:
+- Con Playwright (dv_apply.js): en la tabla, Project # Days, QC IN y QC # Days; en el panel, Project # Days y QC # Days de sólo lectura. Releída: lo demás igual.
+- Valores comprobados: KMV-26-0001 tiene 13 días de proyecto y 2 de QC. KMV-26-0002 muestra el texto de la fórmula porque no tiene QC IN.
+- Las dos automatizaciones no son duplicadas: comparten disparador, pero una avisa y la otra pone la fecha. No se borró ninguna.
+Docs: VISTAS VK-00j2; AUTOMATIZACIONES AU-10b.

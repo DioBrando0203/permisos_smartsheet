@@ -16,9 +16,13 @@ Guía para armar las vistas de cada equipo. Los nombres de pestañas y opciones 
 - VK-00j2 (2026-11-30, pedido del usuario, K2-108): `PROJECT KMV 2.0 - DESIGN COORDINATION` (`528b4eea-d54d-47a4-ad8f-330ffb27d0f9`), sobre la maestra.
   - Es la vista de la coordinación de diseño, que asigna diseñadores.
   - Usa el filtro compartido `Projects`, como `PROJECTS`; sin restricción por usuario y sin agregar filas.
-  - Tabla: `Tracking Project`, `Customer`, `Project Name`, `Task`, `Project Status`, `Date Received`, `Drawing Due Date`, `Designers`, `Permitting Team`.
-  - Panel de sólo lectura: `Tracking Project`, `Project Name`, `Customer`, `Task`, `Date Received`, `Project Address`, `City`, `County`, `Permitting Team`.
+  - Tabla: `Tracking Project`, `Customer`, `Project Name`, `Task`, `Project Status`, `Date Received`, `Drawing Due Date`, `Project # Days`, `QC IN`, `QC # Days`, `Designers`, `Permitting Team`.
+  - Panel de sólo lectura: `Tracking Project`, `Project Name`, `Customer`, `Task`, `Date Received`, `Project # Days`, `Project Address`, `City`, `County`, `Permitting Team` y, al final, `QC # Days`.
   - Panel editable: `Designers`, `Drawing Due Date`, `Project Status`, `Survey Completed`, `Design Completed`, `QC IN`, `QC OUT`.
+  - Demoras (2026-12-01, pedido del usuario: ver cuánto se demora el QC y el proyecto en general; con Playwright, `dv_apply.js`, releída):
+    - `QC # Days`: días desde `QC IN` hasta `QC OUT`, o hasta hoy si el QC sigue abierto.
+    - `Project # Days`: días desde `Date Received` hasta `Design Completed`, o hasta hoy si el diseño sigue abierto.
+    - Las dos son fórmulas de la maestra que vienen de la 1.0 (cuentan días corridos con `NETDAYS`). Sin `QC IN`, `QC # Days` muestra el texto `Add date ``QC IN```.
   - Comentarios y adjuntos se ven y se pueden agregar. Lo que se comenta pasa a `Obs`, que ve el cliente; una nota interna empieza con `#internal`.
   - Creada y configurada con Playwright (`dv_create.js`, `dv_apply.js`), releída y abierta (muestra sólo proyectos).
   - `PROJECTS` sigue permitiendo asignar `Designers`, por decisión del usuario (por si acaso).
