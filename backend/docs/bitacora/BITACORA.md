@@ -1647,3 +1647,10 @@ Hecho:
 - Valores comprobados: KMV-26-0001 tiene 13 días de proyecto y 2 de QC. KMV-26-0002 muestra el texto de la fórmula porque no tiene QC IN.
 - Las dos automatizaciones no son duplicadas: comparten disparador, pero una avisa y la otra pone la fecha. No se borró ninguna.
 Docs: VISTAS VK-00j2; AUTOMATIZACIONES AU-10b.
+
+## 2026-12-01 12:01 -05:00 QC # Days vacía cuando no hay QC IN (VK-00j2)
+
+Estado: hecho.
+Pedido del usuario: "dale", para cambiar el texto que mostraba QC # Days sin fecha de QC.
+Hecho: fórmula de columna de la maestra cambiada por API (comprobado antes que la hoja está en Pruebas). El texto final "Add date QC IN" pasó a vacío; el resto de la fórmula, igual. Releída: título y bloqueo iguales, 79 columnas. Valores: KMV-26-0001 sigue en 2 días; KMV-26-0002 y los trámites, vacíos.
+Docs: VISTAS VK-00j2.

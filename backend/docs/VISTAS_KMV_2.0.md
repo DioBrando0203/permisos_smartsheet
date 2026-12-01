@@ -22,7 +22,8 @@ Guía para armar las vistas de cada equipo. Los nombres de pestañas y opciones 
   - Demoras (2026-12-01, pedido del usuario: ver cuánto se demora el QC y el proyecto en general; con Playwright, `dv_apply.js`, releída):
     - `QC # Days`: días desde `QC IN` hasta `QC OUT`, o hasta hoy si el QC sigue abierto.
     - `Project # Days`: días desde `Date Received` hasta `Design Completed`, o hasta hoy si el diseño sigue abierto.
-    - Las dos son fórmulas de la maestra que vienen de la 1.0 (cuentan días corridos con `NETDAYS`). Sin `QC IN`, `QC # Days` muestra el texto `Add date ``QC IN```.
+    - Las dos son fórmulas de la maestra que vienen de la 1.0 (cuentan días corridos con `NETDAYS`).
+    - Sin `QC IN`, `QC # Days` mostraba el texto `Add date ``QC IN```. Desde el 2026-12-01 (el usuario: "dale") queda vacía: sólo cambió el texto final de la fórmula de columna, por API. Ningún proceso ni hoja de métricas usa esa columna. La maestra sigue con 79 columnas.
   - Comentarios y adjuntos se ven y se pueden agregar. Lo que se comenta pasa a `Obs`, que ve el cliente; una nota interna empieza con `#internal`.
   - Creada y configurada con Playwright (`dv_create.js`, `dv_apply.js`), releída y abierta (muestra sólo proyectos).
   - `PROJECTS` sigue permitiendo asignar `Designers`, por decisión del usuario (por si acaso).
