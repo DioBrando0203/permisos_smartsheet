@@ -1609,3 +1609,14 @@ Hecho:
 - chatgpt/INSTRUCCIONES_PROYECTO.md (5 144 caracteres) y chatgpt/00_LEEME_KMV_2.0.md (LC-xx), copiados a Share/chatgpt_kmv_2.0 con los docs de la 2.0, numerados del 00 al 10.
 - Corregidas líneas viejas: mapa MP-61, MP-63, MP-73 y automatizaciones de HOJAS_Y_PIEZAS; encabezado de AUTOMATIZACIONES_2.0_RESUMEN (28 automatizaciones, 10 encendidas); nombre real quitado de VISTAS.
 Docs: KMV_2.0.md K2-109 y K2-110; README del índice.
+
+## 2026-12-01 11:45 -05:00 Revisión de las vistas que enlaza cada aviso, con la mayoría encendidos (AU-10b)
+
+Estado: hecho, sólo lectura; un cambio pendiente de la confirmación del usuario.
+Pedido del usuario: comprobar que cada aviso lleve la Dynamic View correcta, y hacerlo también con Playwright.
+Hecho:
+- Las 28 automatizaciones leídas con el conector: 21 encendidas.
+- Con Playwright (el usuario volvió a iniciar sesión), dv_list.js y dv_dump.js: las 10 vistas existen, con su origen, su restricción por usuario y la cantidad de accesos, sin correos.
+- Correctos todos los enlaces menos dos: AUTO | QC ALERT y Alert | QC overdue enlazan DESIGN, restringida por Designers, y sus destinatarios no figuran allí; les corresponde DESIGN COORDINATION.
+- Advertencias: Client | Status Update está encendida y escribe a cuentas internas puestas como contacto del cliente; casi todas las vistas sólo las tiene el dueño.
+Docs: AUTOMATIZACIONES AU-10b; chatgpt LC-33; mapa HOJAS_Y_PIEZAS; AUTOMATIZACIONES_2.0_RESUMEN.

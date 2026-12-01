@@ -84,6 +84,38 @@ Prioridad de cada una: obligatoria (sin ella se pierde algo que hoy existe), rec
     - A una persona fija: `AUTO | QC ALERT`, `Alert | QC overdue`, los cuatro avisos de `MOT & Packages` y los dos de `Billing`.
   - `Client | Status Update` queda apagada hasta que la coordinación revise los estados y se haga la prueba con `OT-Others` (AU-08).
   - `DV | New Records Request` de la maestra: borrada por el usuario (AU-09).
+- AU-10b (2026-12-01, pedido del usuario: comprobar que cada aviso lleve la vista correcta, después de encender la mayoría; sólo lectura, con el conector y con Playwright, `dv_list.js` y `dv_dump.js`):
+  - Estado: 28 automatizaciones, 21 encendidas.
+    - Maestra: las 9 encendidas, incluidas `Client | Status Update` y `DV | Project Needs Designer`.
+    - `Permits`: las 4 encendidas.
+    - `MOT & Packages`: 3 de 7 encendidas; siguen apagados los cuatro avisos.
+    - Records: 4 de 5 encendidas; sigue apagado `Alert | Records Reminder`.
+    - `Billing`: las 2 apagadas.
+    - `Design Tickets`: 1 de 1 encendida.
+  - Las 10 vistas existen, con el nombre y el origen esperados. Restricción por usuario:
+    - `DESIGN`: por `Designers`.
+    - `PERMITS TEAM`: por `Permitting Team`.
+    - `RECORDS`: por `Records Owner`.
+    - `DESIGN TICKETS`: por `DT Owner`.
+    - `CUSTOMERS`: por `Client Access`.
+    - Sin restricción: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `MOT & PACKAGES` y `BILLING`.
+  - Correctos (la vista es la de quien recibe el aviso):
+    - `DV | New Project` y `DV | New Project (ID assigned)`: `DESIGN`.
+    - `Alert | Permit Needs Revision`: `DESIGN`.
+    - `DV | Project Needs Designer`: `DESIGN COORDINATION`.
+    - `DV | New Task Permitting Team`: `PERMITS TEAM`.
+    - `Alert | Permit Expiring`: `PERMITS TEAM` para el equipo y `PERMITS` para la coordinación.
+    - Los cuatro de `MOT & Packages`: `MOT & PACKAGES`.
+    - `DV | New Records Request` y `Alert | Records Reminder`: `RECORDS`.
+    - Los dos de `Billing`: `BILLING`.
+    - `DV | New Design Ticket`: `DESIGN TICKETS`.
+    - `Client | Status Update`: `CUSTOMERS`.
+  - Incorrectos: `AUTO | QC ALERT` (al ingeniero y a la coordinación de diseño) y `Alert | QC overdue` (al ingeniero) enlazan `DESIGN`.
+    - Esa vista sólo muestra las filas donde quien entra figura en `Designers`, y ninguno de los dos figura allí: la verían vacía.
+    - La vista que les corresponde es `DESIGN COORDINATION`: muestra todos los proyectos sin restricción y permite editar `QC IN` y `QC OUT`. Cambio pendiente de la confirmación del usuario.
+  - Accesos: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `DESIGN`, `PERMITS TEAM`, `BILLING` y `DESIGN TICKETS` sólo los tiene el dueño. `MOT & PACKAGES` tiene 2 personas, `RECORDS` 2 personas y un grupo, y `CUSTOMERS` 1 persona y un grupo. Quien reciba un aviso de una vista no compartida con él verá el enlace, pero no podrá abrirla.
+  - Con los datos de prueba, `Client | Status Update` le escribe a las personas de `Client Access` de `CC-Crown Castle` y `BS-Blue Stream`. Son cuentas internas de la empresa, que también están en `Permitting Team`, no del cliente; igual les llegaría cada cambio de estado de prueba.
+  - Los avisos por celda de contacto también les llegan a otras personas asignadas en las filas de prueba, no sólo al usuario: diseñadores, equipo de permisos y `Records Owner`.
 
 ## Maestra `PROJECT KMV 2.0 (Prototype)`
 

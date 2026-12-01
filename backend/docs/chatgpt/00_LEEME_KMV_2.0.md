@@ -53,9 +53,10 @@ Estado al 2026-12-01. Este archivo resume lo que existe hoy y manda sobre los de
 - LC-30: procesador en Railway desde el 2026-11-24 (proyecto `KMV`, servicio más PostgreSQL). Tiene token propio de la misma cuenta. Sólo se redespliega con cambios de código. Costo medido: unos US$2 al mes, dentro de los US$5 del plan, con aviso de gasto a US$8. En la PC Linux quedó apagado: nunca dos procesadores, porque repetirían IDs (DESPLIEGUE_RAILWAY).
 - LC-31: encendidas en el servicio: IDs, herencia, `Permits`, `MOT & Packages`, Records, `Billing`, metraje, `Design Tickets`, `Obs` (maestra y `Permits`) y listas de asignación desde `Contact List` (desde el 2026-11-25).
 - LC-32: consumo de la API de Smartsheet: 300 llamadas por minuto por token. El servicio usa de 14 a 20 sin trabajo y se frena solo en 250 (MP-75).
-- LC-33: automatizaciones: 28 en las seis hojas.
-  - Encendidas las 10 que sólo llenan datos.
-  - Las que mandan correo siguen apagadas hasta que el usuario las encienda de a una (AU-10, AU-95). Entre ellas `DV | Project Needs Designer` (`5436949491148676`, AU-17) y `Client | Status Update` (AU-14).
+- LC-33: automatizaciones: 28 en las seis hojas, 21 encendidas desde el 2026-12-01 (AU-10b).
+  - Siguen apagados los cuatro avisos de `MOT & Packages`, `Alert | Records Reminder` y los dos de `Billing`.
+  - Cada aviso enlaza la vista de quien lo recibe. Excepción: los dos avisos de QC enlazan `DESIGN`, que el ingeniero y la coordinación de diseño verían vacía; les corresponde `DESIGN COORDINATION`.
+  - Casi todas las vistas sólo las tiene el dueño: quien recibe un aviso no la puede abrir hasta que se le comparta.
 - LC-34: vistas: las 10 armadas. Con quién se comparte cada una lo decide el usuario; falta compartir `DESIGN COORDINATION` con la coordinación de diseño.
 - LC-35: dashboards: las hojas de métricas 2026 están hechas y comprobadas. Los dashboards en sí y un `HUB 2.0` están pendientes (DB-30). Para 2027 se corre el mismo script con la maestra nueva (DB-20).
 - LC-36: datos de prueba: en la maestra quedan los proyectos `KMV-26-0001` y `KMV-26-0002`. Hay filas de equipo huérfanas, de filas de prueba borradas en la maestra: `Permits` 4, `MOT & Packages` 4, Records 4, `Billing` 13 y `Design Tickets` 2. Inflan las métricas de Records y facturación (DB-31).
