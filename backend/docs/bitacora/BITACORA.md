@@ -1668,3 +1668,12 @@ Hecho:
 - El registro del 2026-12-01 pasa de AU-10b a AU-88b, porque la otra máquina renumeró AU-10 (el del 2026-11-25) a AU-88.
 - LEEME de ChatGPT: regla MP-92c (tipo equivocado: cancelar y crear otro).
 Docs: AUTOMATIZACIONES AU-88b; chatgpt LC-27 y LC-33; copias de Share al día.
+
+## 2026-12-02 00:44 -05:00 Revisión de lo nuevo de la otra máquina (7 commits, hasta 49dbd86)
+
+Estado: revisado; resumen de automatizaciones puesto al día.
+Evidencia: pull sin conflictos. Sin IDs repetidos en los docs; los archivos nuevos de `chatgpt/` no tienen correos ni tokens. Por API, sólo lectura: los 18 avisos por correo de las seis hojas encendidos, cada uno con el enlace a la vista de quien lo recibe (los de QC a `DESIGN COORDINATION`); con las 10 que sólo llenan datos, 28 encendidas.
+Corregido:
+- `AUTOMATIZACIONES_2.0_RESUMEN.md`: el cuerpo seguía en el estado del 2026-11-22 (29, todas apagadas, ideas, viejas por borrar). Puesto al día: 28 encendidas, `AUTO | QC ALERT` a dos personas, enlaces de QC, `Client | Status Update` encendida, viejas borradas, AR-19 nuevo (`DV | Project Needs Designer`) y sección "Antes de usarlas con gente real" (AR-90 a AR-93).
+- AUTOMATIZACIONES AU-17: encendida el 2026-12-01.
+Para el usuario: vistas sin compartir, así que los avisos llevan enlaces que quien los recibe no puede abrir; avisos de filas de prueba que les llegan a personas reales; AR-04 (sólo avisos de asignación en MOT) frente a AU-34 y AU-36 encendidas; a quién va AU-36.

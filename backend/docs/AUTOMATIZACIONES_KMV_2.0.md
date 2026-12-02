@@ -158,7 +158,7 @@ Prioridad de cada una: obligatoria (sin ella se pierde algo que hoy existe), rec
   - Trigger: `When a date is reached`: 2 días después de `QC IN`.
   - Conditions: `QC OUT` `is blank`.
   - Action: `Alert someone` > la persona de QC (ver AU-15). Hora: 9:00.
-- AU-17 `DV | Project Needs Designer` (creada el 2026-11-30, apagada; la enciende el usuario; K2-108).
+- AU-17 `DV | Project Needs Designer` (creada el 2026-11-30, apagada; la enciende el usuario; K2-108). Encendida el 2026-12-01 (AU-88b).
   - Trigger: `When rows are added or changed` > `Stable Tracking Project` changes (cuando el servicio pone el ID).
   - Conditions: `Designers` `is blank`; `Stable Tracking Project` `is not blank`; `Type of Project` `is one of` `KMV-P`, `KMV-Miscellaneous`.
   - Action: `Alert someone` > la coordinación de diseño (persona fija).
