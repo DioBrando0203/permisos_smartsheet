@@ -1668,3 +1668,12 @@ Hecho:
 - El registro del 2026-12-01 pasa de AU-10b a AU-88b, porque la otra máquina renumeró AU-10 (el del 2026-11-25) a AU-88.
 - LEEME de ChatGPT: regla MP-92c (tipo equivocado: cancelar y crear otro).
 Docs: AUTOMATIZACIONES AU-88b; chatgpt LC-27 y LC-33; copias de Share al día.
+
+## 2026-12-09 12:15 -05:00 Consumo de API sin uso del prototipo: 381 556 llamadas en 30 días (K2-111)
+
+Estado: analizado; propuesta pendiente de la decisión del usuario.
+Pedido del usuario: revisar Share/Info: CSV y captura de Admin Center > API, sin trabajo en el prototipo en 8 días.
+Evidencia (sólo lectura):
+- CSV: 360 635 llamadas del procesador a las hojas del prototipo, todas GET; sin escrituras desde el 2026-12-02.
+- Registro de Railway (16:51 a 17:14 UTC): unas 22 llamadas por minuto en reposo. El ciclo completo corre cada 60 s aunque nada cambie, y el ID Manager relee la maestra cada vez (monitor.py, _wait).
+Docs: KMV_2.0.md K2-111.

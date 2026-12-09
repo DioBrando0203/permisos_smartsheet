@@ -274,6 +274,20 @@ Carpeta `Pruebas/Producto/PROJECT KMV 2.0 - Prototype` (prototipo; todo en Prueb
   - `INSTRUCCIONES_PROYECTO.md`: el texto para pegar en la configuración del proyecto.
   - `00_LEEME_KMV_2.0.md`: el estado vigente (LC-xx), que manda sobre los demás archivos.
   - Se copian a `Share` con los docs de la 2.0, numerados del 00 al 10.
+- K2-111 (2026-12-09, el usuario: el Admin Center muestra 381 556 llamadas de API en 30 días, todas con la cuenta del token, y nadie trabajó en el prototipo en 8 días; sólo lectura, el CSV de `Admin Center > API` y el registro de Railway):
+  - Origen: 360 635 llamadas son del procesador sobre las hojas del prototipo, todas lecturas. No hubo escrituras desde el 2026-12-02. Las otras 20 921 son de hojas de prueba viejas, sin uso desde el 2026-11-14.
+  - Por tipo: versión 192 383, hoja (filas) 118 564, columnas 52 954 y conversaciones 15 459.
+  - Medido en reposo (registro de Railway, 23 minutos): unas 22 llamadas por minuto, unas 31 000 al día. SPEC-B21 estimaba unas 15.
+    - La consulta de versión cada 30 s (CA-05) funciona.
+    - Lo que sobra: el ciclo completo corre cada `IDS_MONITOR_INTERVAL_SECONDS` (60) aunque nada haya cambiado (`monitor.py`, `_wait`). El ID Manager no está detrás de `GatedStep` como los demás pasos y relee la maestra (versión, columnas y filas) en cada ciclo.
+    - `Obs` relee la maestra, sus columnas y las conversaciones cada 2 minutos (CA-04).
+  - No es un problema de cupo: es el 7 % de 300 por minuto, y Smartsheet no cobra por llamada. Sí lo es de desperdicio: casi todo ocurre sin nadie trabajando (noches y fines de semana). Con la maestra de producción (unas 6 000 filas) cada lectura pesa más, en tiempo y en CPU de Railway. Además, todo figura a nombre de la cuenta dueña del token.
+  - Propuesta, pendiente de la decisión del usuario (completa K2-96c):
+    - El ID Manager se salta, como los demás pasos, si la maestra y `Contact List` no cambiaron de versión y la pasada anterior no escribió ni falló. Corre igual cada 10 minutos.
+    - `Obs` mira sólo las conversaciones cada 2 minutos y lee la maestra sólo si hay una nueva.
+    - Fuera del horario de trabajo (por ejemplo de 20:00 a 7:00 de Lima y los domingos), consulta más lenta.
+    - Estimado: de unas 22 a unas 3 llamadas por minuto en reposo, sin cambiar la respuesta en horas de trabajo.
+    - Para producción, una cuenta de servicio aparte (SPEC-B22 DP-11), para que las llamadas no figuren a nombre de una persona.
 
 ## Mi opinión (Claude)
 
