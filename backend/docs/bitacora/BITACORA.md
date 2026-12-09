@@ -1677,3 +1677,21 @@ Evidencia (sólo lectura):
 - CSV: 360 635 llamadas del procesador a las hojas del prototipo, todas GET; sin escrituras desde el 2026-12-02.
 - Registro de Railway (16:51 a 17:14 UTC): unas 22 llamadas por minuto en reposo. El ciclo completo corre cada 60 s aunque nada cambie, y el ID Manager relee la maestra cada vez (monitor.py, _wait).
 Docs: KMV_2.0.md K2-111.
+
+## 2026-12-09 12:57 -05:00 Menos llamadas en reposo: ID Manager con versión, Obs liviano y horario de descanso (K2-111, SPEC-B21 CA-06 a CA-08)
+
+Estado: hecho en código y probado; falta el push del usuario y medir en Railway.
+Pedido del usuario: "dale", después de la propuesta de K2-111. Preguntas: si interrumpe algo (no: Railway cambia de versión con el bloqueo de DP-05) y si en horario de trabajo va igual de rápido (sí).
+Consulta previa: si la API se cobra aparte. No: viene con el plan Business o Enterprise y sólo tiene un límite de 300 por minuto por token. Fuentes oficiales:
+- help.smartsheet.com/articles/1072100-smartsheet-api-faqs
+- developers.smartsheet.com/api/smartsheet/introduction
+- developers.smartsheet.com/api/smartsheet/guides/advanced-topics/scalability-options
+- help.smartsheet.com/articles/2483686-view-api-users-and-usage-data
+Ninguna menciona cobro por llamada.
+Hecho:
+- monitor.py: el ID Manager se salta con la misma versión de la maestra; corre si la pasada anterior escribió o falló, sin versión, o cada IDS_MONITOR_FORCE_SECONDS (600). Las versiones entre ciclos se comparten con los pasos (VersionBoard).
+- quiet.py (nuevo): horario de descanso (20-7 y domingos, America/Lima). Sin cambios recientes, consulta cada 120 s y ciclo cada 300 s; con un cambio, ritmo normal.
+- obs/sync.py: lee primero sólo las conversaciones; workspace, columnas y filas sólo si hay un comentario nuevo. Los de filas borradas quedan en memoria y no se releen.
+- config.py, main.py y .env.example: variables nuevas con valores por defecto, sin cambios en Railway.
+Evidencia: pytest 238 pasan (8 nuevas en test_ids_monitor, test_quiet_hours y test_obs_sync); ruff check y ruff format --check sin errores.
+Docs: SPEC-B21 (CA-06 a CA-08, CA-B21-08 a 10); KMV_2.0 K2-111; mapa MP-72 a MP-74; DESPLIEGUE RW-13b y RW-16; LEEME de ChatGPT LC-32.

@@ -288,6 +288,13 @@ Carpeta `Pruebas/Producto/PROJECT KMV 2.0 - Prototype` (prototipo; todo en Prueb
     - Fuera del horario de trabajo (por ejemplo de 20:00 a 7:00 de Lima y los domingos), consulta más lenta.
     - Estimado: de unas 22 a unas 3 llamadas por minuto en reposo, sin cambiar la respuesta en horas de trabajo.
     - Para producción, una cuenta de servicio aparte (SPEC-B22 DP-11), para que las llamadas no figuren a nombre de una persona.
+  - Pregunta del usuario: si la API se cobra aparte. No: viene con el plan Business o Enterprise. El único límite es de 300 por minuto por token, y la página del Admin Center es de control, no de facturación (fuentes oficiales en la bitácora del 2026-12-09).
+  - Hecho en código (2026-12-09, el usuario: "dale"; SPEC-B21 CA-06 a CA-08, 238 pruebas pasan):
+    - El ID Manager se salta si la maestra no cambió.
+    - `Obs` lee primero sólo las conversaciones y recuerda las de filas borradas.
+    - Horario de descanso de 20:00 a 7:00 de Lima y los domingos, que se aplica sólo sin cambios recientes.
+    - En horario de trabajo y con cambios, el procesador reacciona igual que antes.
+    - Falta: push del usuario (Railway redespliega solo) y medir el consumo en el registro de Railway después del despliegue.
 
 ## Mi opinión (Claude)
 

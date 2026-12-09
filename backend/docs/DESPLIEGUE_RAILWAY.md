@@ -66,6 +66,14 @@ Guía para llevar el procesador (ID Manager, hojas de equipo, `Obs`, metraje) y 
   - Con trabajo aparecen `PUT` o `POST` (escrituras) y la consulta pasa a cada 5 s.
   - Avisos y errores salen como `WARNING` o `ERROR`.
   - Medido sin trabajo: 14 a 20 llamadas por minuto. El límite de Smartsheet es 300 y el freno propio, 250.
+  - Medido el 2026-12-09, sin trabajo: unas 22 por minuto (`KMV_2.0.md` K2-111). Desde ese cambio (SPEC-B21 CA-06 a CA-08):
+    - El ciclo de cada minuto sólo relee la maestra (workspace, columnas, filas) si cambió. Si no, quedan las versiones de cada hoja.
+    - `Obs` lee sólo `/discussions`, salvo que haya un comentario nuevo.
+    - De 20:00 a 7:00 de Lima y los domingos, sin trabajo: `/version` cada 2 minutos y ciclo cada 5.
+- RW-16: horario de descanso (SPEC-B21 CA-08): `IDS_MONITOR_QUIET_HOURS` (`20-7`; vacía lo apaga), `IDS_MONITOR_QUIET_DAYS` (`sun`), `IDS_MONITOR_QUIET_POLL_SECONDS` (120), `IDS_MONITOR_QUIET_INTERVAL_SECONDS` (300), `IDS_MONITOR_TIMEZONE` (`America/Lima`) e `IDS_MONITOR_FORCE_SECONDS` (600, pasada forzada del ID Manager).
+  - No hace falta definirlas: sin ellas valen esos valores.
+  - Para cambiar una, desde la raíz del repo: `railway variable set IDS_MONITOR_QUIET_HOURS=21-6 --skip-deploys` y después `railway service redeploy`.
+  - Un valor inválido corta el arranque; Railway mantiene el despliegue anterior.
 - RW-14: nunca más de una réplica ni más de un worker. Si en un despliegue conviven dos versiones, la nueva espera el bloqueo (DP-05).
 - RW-15: la CLI de Railway en el equipo Linux (instalada el 2026-11-24, versión 5.75.0):
   - Se instala con `npm install -g @railway/cli@5.75.0`, sin `sudo`.
