@@ -7,6 +7,12 @@ Herramienta opcional para que una IA (o una persona) revise o cambie en Smartshe
 - Requisitos: Node.js 20 o más y un escritorio (el navegador se abre en pantalla para que el usuario inicie sesión).
 - Desde esta carpeta: `npm install` y luego `npx playwright install --with-deps chromium` (la segunda instala el navegador y sus librerías; puede pedir `sudo`).
 
+## Instalar (Windows)
+
+- Probado el 2026-12-15 con Node 24: desde esta carpeta, `npm ci` y luego `npx playwright install chromium` (sin `--with-deps`).
+- El perfil queda en `%USERPROFILE%\.config\galp_smartsheet_ui\profile`, fuera del repo.
+- En `/run`, `f` y `arg` aceptan una ruta absoluta (por ejemplo, un script de lectura en una carpeta temporal), codificada para la dirección.
+
 ## Arrancar
 
 - `npm start` (o `node pwserver.js`). Se abre Chrome en `app.smartsheet.com`.

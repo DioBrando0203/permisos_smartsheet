@@ -1677,3 +1677,19 @@ Corregido:
 - `AUTOMATIZACIONES_2.0_RESUMEN.md`: el cuerpo seguía en el estado del 2026-11-22 (29, todas apagadas, ideas, viejas por borrar). Puesto al día: 28 encendidas, `AUTO | QC ALERT` a dos personas, enlaces de QC, `Client | Status Update` encendida, viejas borradas, AR-19 nuevo (`DV | Project Needs Designer`) y sección "Antes de usarlas con gente real" (AR-90 a AR-93).
 - AUTOMATIZACIONES AU-17: encendida el 2026-12-01.
 Para el usuario: vistas sin compartir, así que los avisos llevan enlaces que quien los recibe no puede abrir; avisos de filas de prueba que les llegan a personas reales; AR-04 (sólo avisos de asignación en MOT) frente a AU-34 y AU-36 encendidas; a quién va AU-36.
+
+## 2026-12-15 23:57 -05:00 Revisión en vivo de las Dynamic Views (VK-00w2)
+
+Estado: hecho, sólo lectura; nada cambiado en Smartsheet.
+Pedido del usuario: revisar en vivo las Dynamic Views con Playwright; autorizó instalar lo necesario.
+Hecho:
+- `herramientas/smartsheet_ui` instalada en el equipo Windows (`npm ci`; Chromium de Playwright ya estaba). El usuario inició sesión a mano.
+- Leídas las 10 vistas con `dv_list.js` y `dv_dump.js`. Filtros de hoja y textos de ayuda del panel releídos en la pantalla de ajustes, sin guardar.
+Evidencia y diferencias con la guía:
+- Ya no aparecen las 5 vistas de ejemplo o de prueba.
+- Columnas de más en la tabla de `PROJECTS` (`Priority`, `Construction Manager`, `Contractor`), de `PERMITS` (`Priority`, `Customer`, otro orden) y de `MOT & PACKAGES` (`Agency`).
+- El texto de ayuda del panel está apagado en `PROJECTS` y `PERMITS`.
+- Ahora están compartidas `DESIGN` (grupo `DV Designers`) y `PERMITS TEAM` (grupo `DV Permit Team`), y `MOT & PACKAGES` tiene 3 personas además del dueño.
+- Lo demás coincide con la guía.
+Docs: VISTAS VK-00w y VK-00w2; AUTOMATIZACIONES_2.0_RESUMEN AR-90; README de `herramientas/smartsheet_ui` (instalación en Windows).
+Pendiente del usuario: decir si las columnas nuevas las puso él (para pasarlas a la guía) o si se quitan; los textos de ayuda del panel; compartir las vistas que siguen sólo con el dueño.

@@ -39,7 +39,18 @@ Guía para armar las vistas de cada equipo. Los nombres de pestañas y opciones 
   - `PROJECT KMV 2.0 - DESIGN TICKETS`: `4ddedf77-4834-45af-9aef-7a7e9d45a712`.
   - `PROJECT KMV 2.0 - CUSTOMERS`: `ea399e51-7048-4841-9721-45ae3b804769`.
   - `PROJECT KMV 2.0 - DESIGN COORDINATION`: `528b4eea-d54d-47a4-ad8f-330ffb27d0f9` (desde el 2026-11-30, VK-00j2).
-  - Otras de la cuenta, de ejemplo o de prueba: tres `Dynamic View Sample` (hoja `1361957866131332`), `Project List Report - DYNAMIC VIEW SAMPLE` (reporte `6496799574413188`) y `TEST - Report - Customer1+Customer2` (reporte `830404794732420`). Decisión del usuario (2026-11-25): se quedan.
+  - Otras de la cuenta, de ejemplo o de prueba: tres `Dynamic View Sample` (hoja `1361957866131332`), `Project List Report - DYNAMIC VIEW SAMPLE` (reporte `6496799574413188`) y `TEST - Report - Customer1+Customer2` (reporte `830404794732420`). Decisión del usuario (2026-11-25): se quedan. El 2026-12-15 ya no aparecen en la lista de la cuenta (VK-00w2), y ningún registro del repo dice que se hayan borrado.
+- VK-00w2 (2026-12-15 23:57, pedido del usuario: revisar las vistas en vivo; leído con `herramientas/smartsheet_ui` desde el equipo Windows, `dv_list.js` y `dv_dump.js`, sólo lectura, nada cambiado):
+  - La cuenta tiene sólo las 10 vistas de la 2.0 de VK-00w, con los mismos ids y orígenes.
+  - Iguales a la guía: `DESIGN COORDINATION` (VK-00j2), `PERMITS TEAM` (VK-27 a VK-29, con la regla vieja `Project` que sobra), `RECORDS` (VK-37 a VK-39; reglas `VK-39` y `FP`), `BILLING` (VK-41 a VK-43), `DESIGN TICKETS` (VK-50 a VK-52) y `CUSTOMERS` (VK-00t5).
+  - Filtros de hoja releídos en pantalla: `PROJECTS` y `DESIGN COORDINATION` con `Projects`; `PERMITS` con `Permits`.
+  - `PROJECTS`: la tabla tiene 13 columnas: `Priority` primero y, al final, `Construction Manager` y `Contractor` (VK-12 dice 10, desde `Tracking Project`). Panel, obligatorios y regla `Design` como VK-13 y VK-14.
+  - `PERMITS`: la tabla tiene `Priority` primero, `Type of Project` antes de `Parent Project` y `Customer` antes de `Project Name` (VK-17 dice 8 columnas). Panel como VK-18.
+  - `PROJECTS` y `PERMITS`: el interruptor `Details panel description` está apagado, así que el panel no muestra los textos de ayuda de VK-13 y VK-18.
+  - `MOT & PACKAGES`: la tabla tiene `Agency` en el puesto 3 (no está en VK-32). Panel y reglas como VK-33 y VK-34.
+  - `DESIGN`: sigue sobre el reporte `KMV 2.0 | Design Projects`, no sobre la maestra (VK-00c). Tabla y panel como VK-22 y VK-23; sin la regla opcional `Footage` (VK-24); comentarios visibles sin poder agregar (VK-09b, en pausa).
+  - Cambios en los accesos desde el 2026-12-01 (AU-88b): `DESIGN` está compartida con el grupo `DV Designers` y `PERMITS TEAM` con el grupo `DV Permit Team`; `MOT & PACKAGES` pasó de 1 a 3 personas además del dueño. Sin cambios: `RECORDS` (1 persona y el grupo `DV Permit Team`) y `CUSTOMERS` (el grupo `DV Permit Team`). Sólo las tiene el dueño: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `BILLING` y `DESIGN TICKETS`.
+  - Las columnas de más y el nuevo orden en `PROJECTS`, `PERMITS` y `MOT & PACKAGES` no están en ningún registro: hay que preguntarle al usuario si los hizo él y, si es así, pasarlos a VK-12, VK-17 y VK-32.
 - VK-00i: sobre una hoja, la vista ve al instante cualquier columna nueva; sobre un reporte habría que agregarla al reporte a mano (la API no edita reportes). Por eso ninguna vista usa reporte.
 
 ## Por qué casi todas van sobre su hoja
