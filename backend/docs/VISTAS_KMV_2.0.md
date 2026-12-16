@@ -50,7 +50,7 @@ Guía para armar las vistas de cada equipo. Los nombres de pestañas y opciones 
   - `MOT & PACKAGES`: la tabla tiene `Agency` en el puesto 3 (no está en VK-32). Panel y reglas como VK-33 y VK-34.
   - `DESIGN`: sigue sobre el reporte `KMV 2.0 | Design Projects`, no sobre la maestra (VK-00c). Tabla y panel como VK-22 y VK-23; sin la regla opcional `Footage` (VK-24); comentarios visibles sin poder agregar (VK-09b, en pausa).
   - Cambios en los accesos desde el 2026-12-01 (AU-88b): `DESIGN` está compartida con el grupo `DV Designers` y `PERMITS TEAM` con el grupo `DV Permit Team`; `MOT & PACKAGES` pasó de 1 a 3 personas además del dueño. Sin cambios: `RECORDS` (1 persona y el grupo `DV Permit Team`) y `CUSTOMERS` (el grupo `DV Permit Team`). Sólo las tiene el dueño: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `BILLING` y `DESIGN TICKETS`.
-  - Las columnas de más y el nuevo orden en `PROJECTS`, `PERMITS` y `MOT & PACKAGES` no están en ningún registro: hay que preguntarle al usuario si los hizo él y, si es así, pasarlos a VK-12, VK-17 y VK-32.
+  - Las columnas de más y el nuevo orden en `PROJECTS`, `PERMITS` y `MOT & PACKAGES`, y los accesos nuevos, los puso el usuario (confirmado el 2026-12-16: "todo lo nuevo lo puse yo"). Las columnas ya están en VK-12, VK-17 y VK-32.
 - VK-00i: sobre una hoja, la vista ve al instante cualquier columna nueva; sobre un reporte habría que agregarla al reporte a mano (la API no edita reportes). Por eso ninguna vista usa reporte.
 
 ## Por qué casi todas van sobre su hoja
@@ -117,7 +117,7 @@ Origen de las dos: la hoja `PROJECT KMV 2.0 (Prototype)`. Una vista para proyect
 ### 1A. `PROJECT KMV 2.0 - PROJECTS`
 
 - VK-11: en la maestra, filtro compartido `Projects`: `Type of Project` `is one of` `KMV-P`, `KMV-Miscellaneous` (VK-01b). `General`: `Restrict view by current user` sin restricción; `Restrict view by sheet filter` = `Projects`; `New Item Submission` = `Allow`.
-- VK-12: `View Display` > `Visible fields`, en este orden: `Tracking Project`, `Linked Tracking`, `Type of Project`, `Customer`, `Project Name`, `Project Status`, `Date Received`, `Drawing Due Date`, `Designers`, `Permitting Team`.
+- VK-12: `View Display` > `Visible fields`, en este orden: `Priority`, `Tracking Project`, `Linked Tracking`, `Type of Project`, `Customer`, `Project Name`, `Project Status`, `Date Received`, `Drawing Due Date`, `Designers`, `Permitting Team`, `Construction Manager`, `Contractor`. `Priority`, `Construction Manager` y `Contractor` los agregó el usuario (confirmado el 2026-12-16, VK-00w2).
 - VK-13: `Details Panel`, en este orden:
   - Para crear (obligatorios): `Type of Project`, `Customer`, `Date Received`, `Project Name`.
   - Datos del proyecto: `Project Address`, `City`, `County`, `Task`, `Priority`, `CC System`, `Drawing Due Date`, `Linked Tracking`.
@@ -131,7 +131,7 @@ Origen de las dos: la hoja `PROJECT KMV 2.0 (Prototype)`. Una vista para proyect
 ### 1B. `PROJECT KMV 2.0 - PERMITS`
 
 - VK-16: en la maestra, filtro compartido `Permits`: `Type of Project` `is one of` `KMV-Permit`, `KMV-Line`, `KMV-MOT` (VK-01b). `General`: sin restricción por usuario; `Restrict view by sheet filter` = `Permits`; `New Item Submission` = `Allow`. Ojo: una fila nueva sin tipo no cumple el filtro; `Type of Project` es lo primero y obligatorio.
-- VK-17: `View Display` > `Visible fields`: `Tracking Project`, `Linked Tracking`, `Parent Project`, `Type of Project`, `Agency`, `Project Status`, `Permitting Team`, `Project Name`.
+- VK-17: `View Display` > `Visible fields`: `Priority`, `Tracking Project`, `Linked Tracking`, `Type of Project`, `Parent Project`, `Agency`, `Project Status`, `Permitting Team`, `Customer`, `Project Name`. `Priority`, `Customer` y este orden los puso el usuario (confirmado el 2026-12-16, VK-00w2).
 - VK-18: `Details Panel`, en este orden:
   - Para crear (obligatorios): `Type of Project`, `Parent Project`, `Agency`.
   - Opcionales: `Permitting Team` (vacío = el del proyecto), `Contractor`, `Records Needed` y `Records Owner` (Records de esta agencia: la fila de Records se crea sola, siempre que haya `Agency`), `Project Status` (sólo si nace `NO PERMIT REQUIRED`, o para cancelar con `CANCELLED`), `Prepare Packages` (sólo si este permiso lleva su propio paquete: crea su fila `Package` en `MOT & Packages`, HP-18).
@@ -178,7 +178,7 @@ Origen: la hoja `Permits (Prototype)`: sus permisos y líneas y sus proyectos `K
 Origen: la hoja `MOT & Packages (Prototype)` (filas `Package` y `MOT`). Sólo lo que la persona de MOT usa de verdad (capturas del usuario, 2026-11-05, y historial 2026): nada más para no cargar la vista.
 
 - VK-31: `General`: `Restrict view by current user`: sin restricción (corregido 2026-11-17 18:21: los paquetes los completa una sola persona para todos los proyectos, 15 de 17 en el historial, fuera quien fuera el `Permitting Team`; con la restricción vería sólo 1 de cada 5); sin filtro de hoja; `New Item Submission` = `Do Not Allow` (las filas `Package` salen al marcar `Prepare Packages` en el proyecto, o en un permiso que lleva su propio paquete; las `MOT`, de las hijas `KMV-MOT`).
-- VK-32: `Visible fields`: `Tracking Project`, `Linked Tracking`, `Row Type`, `Project Name`, `MOT Status`, `Prepare Packages Request`, `Prepare Packages Completed`, `Design MOT Request`, `Design MOT Completed`.
+- VK-32: `Visible fields`: `Tracking Project`, `Linked Tracking`, `Agency` (la agregó el usuario, confirmado el 2026-12-16, VK-00w2), `Row Type`, `Project Name`, `MOT Status`, `Prepare Packages Request`, `Prepare Packages Completed`, `Design MOT Request`, `Design MOT Completed`.
 - VK-33: `Details Panel`, en este orden:
   - Read-only: `Tracking Project`, `Linked Tracking`, `Row Type`, `Agency`, `Customer`, `Project Name`, `City`, `Designers`.
   - Packages: `Prepare Packages Request`, `Prepare Packages QC`, `Prepare Packages Completed`.

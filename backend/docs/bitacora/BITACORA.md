@@ -1692,4 +1692,5 @@ Evidencia y diferencias con la guía:
 - Ahora están compartidas `DESIGN` (grupo `DV Designers`) y `PERMITS TEAM` (grupo `DV Permit Team`), y `MOT & PACKAGES` tiene 3 personas además del dueño.
 - Lo demás coincide con la guía.
 Docs: VISTAS VK-00w y VK-00w2; AUTOMATIZACIONES_2.0_RESUMEN AR-90; README de `herramientas/smartsheet_ui` (instalación en Windows).
-Pendiente del usuario: decir si las columnas nuevas las puso él (para pasarlas a la guía) o si se quitan; los textos de ayuda del panel; compartir las vistas que siguen sólo con el dueño.
+Actualización (2026-12-16): el usuario confirmó que las columnas y los accesos nuevos los puso él; las columnas pasaron a VISTAS VK-12, VK-17 y VK-32.
+Pendiente del usuario: los textos de ayuda del panel; compartir las vistas que siguen sólo con el dueño.
