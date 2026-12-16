@@ -279,7 +279,7 @@ Carpeta `Pruebas/Producto/PROJECT KMV 2.0 - Prototype` (prototipo; todo en Prueb
   - Antes de borrarlas se documentó cada una al detalle y se guardó su configuración exacta, para poder rearmarlas (`vistas_anteriores/kmv_2_0_estado_2026-12-16.md` VA-80 a VA-92 y `respaldo_2026-12-16.json`).
   - Hojas, servicio y datos sin cambios: la maestra sigue con 79 columnas.
   - Pendiente del usuario (AUTOMATIZACIONES AU-88c):
-    - 14 avisos encendidos enlazan vistas borradas: apagarlos, quitarles el enlace o apuntarlos a otra cosa.
+    - 14 avisos encendidos enlazan vistas borradas. Decisión del usuario (2026-12-16): por ahora se dejan como están; más adelante se apagan, se les quita el enlace o se apuntan a otra cosa.
     - Por dónde trabajan ahora la coordinación y los equipos que perdieron su vista: la hoja directa, compartiéndola, o una vista nueva.
 
 ## Mi opinión (Claude)

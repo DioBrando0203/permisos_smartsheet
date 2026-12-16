@@ -134,7 +134,7 @@ Prioridad de cada una: obligatoria (sin ella se pierde algo que hoy existe), rec
     - `Records Requests`: `DV | New Records Request` y `Alert | Records Reminder`.
     - `Billing`: `Alert | Ready to send invoice` y `Alert | Sent without payment (weekly)`.
     - `Design Tickets`: `DV | New Design Ticket`.
-  - No se tocaron. Qué hacer con ellos lo decide el usuario: apagarlos, quitarles el enlace o apuntarlos a otra cosa.
+  - No se tocaron. Decisión del usuario (2026-12-16): por ahora se dejan como están, encendidos y con el enlace roto, mientras esté documentado. Más adelante se decide si se apagan, se les quita el enlace o se apuntan a otra cosa.
 
 ## Maestra `PROJECT KMV 2.0 (Prototype)`
 

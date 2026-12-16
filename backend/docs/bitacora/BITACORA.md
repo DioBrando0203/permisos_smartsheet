@@ -1714,3 +1714,4 @@ Evidencia: lista releída con `dv_list.js`: quedan sólo `PROJECT KMV 2.0 - DESI
 Efectos: 14 avisos encendidos quedaron con el enlace a una vista borrada (AU-88c). Perdieron el acceso 3 personas de `MOT & PACKAGES`, y 1 persona y el grupo `DV Permit Team` en `RECORDS` y `CUSTOMERS`.
 Docs: VISTAS VK-00w3 y nota de estado; `vistas_anteriores` README VA-08d y estado VA-80 a VA-89; AUTOMATIZACIONES AU-88c; RESUMEN AR-90; KMV_2.0 K2-111; mapa HOJAS_Y_PIEZAS; chatgpt LC-15 y LC-34; PLAYWRIGHT PW-35. Las copias de `Share` no están en este equipo: hay que ponerlas al día desde el equipo Linux.
 Pendiente del usuario: qué hacer con los 14 avisos y por dónde trabajan ahora la coordinación y los equipos que perdieron su vista.
+Decisión del usuario (2026-12-16): los 14 avisos se dejan como están por ahora, mientras esté documentado (AU-88c, K2-111).
