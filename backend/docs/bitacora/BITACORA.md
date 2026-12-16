@@ -1694,3 +1694,10 @@ Evidencia y diferencias con la guía:
 Docs: VISTAS VK-00w y VK-00w2; AUTOMATIZACIONES_2.0_RESUMEN AR-90; README de `herramientas/smartsheet_ui` (instalación en Windows).
 Actualización (2026-12-16): el usuario confirmó que las columnas y los accesos nuevos los puso él; las columnas pasaron a VISTAS VK-12, VK-17 y VK-32.
 Pendiente del usuario: los textos de ayuda del panel; compartir las vistas que siguen sólo con el dueño.
+
+## 2026-12-16 00:07 -05:00 Foto y respaldo de las 10 vistas de la 2.0 (VA-80 a VA-92)
+
+Estado: hecho, sólo lectura; nada borrado ni cambiado.
+Pedido del usuario: documentar cómo está todo antes de borrar casi todas las vistas (dejaría probablemente las de diseño y de permisos) y darle opciones.
+Hecho: con `herramientas/smartsheet_ui` se leyeron `config`, `form` y accesos de las 10 vistas. El respaldo exacto está en `vistas_anteriores/respaldo_2026-12-16.json`, sin correos (comprobado: ningún `@`). La descripción legible está en `vistas_anteriores/kmv_2_0_estado_2026-12-16.md`, con los avisos que enlazan cada vista según AUTOMATIZACIONES (2026-12-01).
+Pendiente del usuario: qué vistas se quedan y si se borran o se archivan. Antes de borrar: volver a buscar en vivo qué automatizaciones y dashboards enlazan cada vista (PW-16) y decidir qué pasa con esos avisos.

@@ -14,6 +14,7 @@ Fuente: lectura con el navegador de la cuenta dueña (la API pública no lee Dyn
 - `kmv_1_0_0.md`: la vista sobre `PROJECT KMV 1.0.0` y los avisos de esa hoja (VA-50 a VA-59).
 - `piloto_tareas.md`: la primera vista piloto, sobre `Tareas (Piloto)` (VA-60 a VA-69).
 - `kmv_2_0.md`: vistas de la 2.0 borradas a pedido del usuario, con lo que tenían (VA-70 a VA-79).
+- `kmv_2_0_estado_2026-12-16.md` y `respaldo_2026-12-16.json`: foto completa de las 10 vistas de la 2.0 al 2026-12-16, antes de que el usuario decida cuáles borrar, y cómo rearmarlas (VA-80 a VA-92).
 
 ## Cómo funcionaban (común)
 

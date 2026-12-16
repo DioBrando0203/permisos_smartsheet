@@ -1,0 +1,3873 @@
+[
+ {
+  "id": "9141993d-83a6-4d81-bdb6-f1cb96d5fb49",
+  "name": "PROJECT KMV 2.0 - PROJECTS",
+  "url": "https://app.smartsheet.com/dynamicview/views/9141993d-83a6-4d81-bdb6-f1cb96d5fb49",
+  "source": {
+   "type": "SHEET",
+   "id": 1979884168761220,
+   "name": "PROJECT KMV 2.0 (Prototype)"
+  },
+  "shares": [
+   {
+    "level": "OWNER",
+    "person": true
+   }
+  ],
+  "readable": {
+   "user_column": null,
+   "sheet_filter_id": "2065887177428868",
+   "new_rows": true,
+   "comments": {
+    "show": true,
+    "add": true,
+    "notify": "SOURCE_SHEET"
+   },
+   "attachments": {
+    "show": true,
+    "add": true
+   },
+   "export_csv": true,
+   "table": [
+    "Priority",
+    "Tracking Project",
+    "Linked Tracking",
+    "Type of Project",
+    "Customer",
+    "Project Name",
+    "Project Status",
+    "Date Received",
+    "Drawing Due Date",
+    "Designers",
+    "Permitting Team",
+    "Construction Manager",
+    "Contractor"
+   ],
+   "panel": [
+    [
+     "Type of Project",
+     "req"
+    ],
+    [
+     "Customer",
+     "req"
+    ],
+    [
+     "Date Received",
+     "req"
+    ],
+    [
+     "Project Name",
+     "req"
+    ],
+    [
+     "Project Address",
+     ""
+    ],
+    [
+     "City",
+     ""
+    ],
+    [
+     "County",
+     ""
+    ],
+    [
+     "Task",
+     ""
+    ],
+    [
+     "Priority",
+     ""
+    ],
+    [
+     "CC System",
+     ""
+    ],
+    [
+     "Drawing Due Date",
+     ""
+    ],
+    [
+     "Linked Tracking",
+     ""
+    ],
+    [
+     "Designers",
+     ""
+    ],
+    [
+     "Permitting Team",
+     ""
+    ],
+    [
+     "Surveyor",
+     ""
+    ],
+    [
+     "Engineer",
+     ""
+    ],
+    [
+     "Prepare Packages",
+     ""
+    ],
+    [
+     "DT Owner",
+     ""
+    ],
+    [
+     "Construction Manager",
+     ""
+    ],
+    [
+     "Contractor",
+     ""
+    ],
+    [
+     "Project Status",
+     ""
+    ],
+    [
+     "Survey Completed",
+     ""
+    ],
+    [
+     "Design Completed",
+     ""
+    ],
+    [
+     "PM Approval Date",
+     ""
+    ],
+    [
+     "LT",
+     ""
+    ],
+    [
+     "Tracking Project",
+     "ro"
+    ],
+    [
+     "Design Ticket",
+     "ro"
+    ],
+    [
+     "Mile Post",
+     "ro"
+    ],
+    [
+     "Invoice Status",
+     "ro"
+    ],
+    [
+     "Obs",
+     "ro"
+    ]
+   ],
+   "rules": [
+    {
+     "name": "Design",
+     "when": [
+      "Type of Project",
+      "HAS_ANY_OF",
+      [
+       "KMV-P"
+      ]
+     ],
+     "actions": [
+      [
+       "EDITABLE",
+       [
+        "DT Owner"
+       ]
+      ],
+      [
+       "READ_ONLY",
+       [
+        "Design Ticket",
+        "Mile Post"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "raw": {
+   "create": {
+    "name": "PROJECT KMV 2.0 - PROJECTS",
+    "viewSourceType": "SHEET",
+    "viewSourceId": 1979884168761220
+   },
+   "put": {
+    "name": "PROJECT KMV 2.0 - PROJECTS",
+    "config": {
+     "displayComments": true,
+     "canAddComments": true,
+     "displayAttachments": true,
+     "canAddAttachments": true,
+     "commentNotificationTarget": "SOURCE_SHEET",
+     "userColumnId": null,
+     "intakeSheetId": 1979884168761220,
+     "canDownload": true,
+     "displayedFields": [
+      {
+       "type": "PICKLIST",
+       "ordinal": 0,
+       "columnId": 1926129887514500
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 1,
+       "columnId": 8681529328570244
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 2,
+       "columnId": 518755003961220
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 3,
+       "columnId": 7555629421727620
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 4,
+       "columnId": 6148254538174340
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 5,
+       "columnId": 5022354631331716
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 6,
+       "columnId": 6816757607862148
+      },
+      {
+       "type": "DATE",
+       "ordinal": 7,
+       "columnId": 8400054351859588
+      },
+      {
+       "type": "DATE",
+       "ordinal": 8,
+       "columnId": 1081704957382532
+      },
+      {
+       "type": "MULTI_CONTACT_LIST",
+       "ordinal": 9,
+       "columnId": 5972332677730180
+      },
+      {
+       "type": "CONTACT_LIST",
+       "ordinal": 10,
+       "columnId": 3720532864044932
+      },
+      {
+       "type": "CONTACT_LIST",
+       "ordinal": 11,
+       "columnId": 7098232584572804
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 12,
+       "columnId": 1468733050359684
+      }
+     ],
+     "sheetFilterId": "2065887177428868"
+    },
+    "form": {
+     "fields": [
+      {
+       "columnId": 7555629421727620,
+       "ordinal": 0,
+       "required": true,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6148254538174340,
+       "ordinal": 1,
+       "required": true,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 8400054351859588,
+       "ordinal": 2,
+       "required": true,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5022354631331716,
+       "ordinal": 3,
+       "required": true,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 2770554817646468,
+       "ordinal": 4,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 7274154445016964,
+       "ordinal": 5,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1644654910803844,
+       "ordinal": 6,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 4177929701199748,
+       "ordinal": 7,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1926129887514500,
+       "ordinal": 8,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6429729514884996,
+       "ordinal": 9,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1081704957382532,
+       "ordinal": 10,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 518755003961220,
+       "ordinal": 11,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5972332677730180,
+       "ordinal": 12,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3720532864044932,
+       "ordinal": 13,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 2594632957202308,
+       "ordinal": 14,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 8224132491415428,
+       "ordinal": 15,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5831595189374852,
+       "ordinal": 16,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 7379707561283460,
+       "ordinal": 17,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 7098232584572804,
+       "ordinal": 18,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1468733050359684,
+       "ordinal": 19,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6816757607862148,
+       "ordinal": 20,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6711204491595652,
+       "ordinal": 21,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 8963004305280900,
+       "ordinal": 22,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 61358166806404,
+       "ordinal": 23,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5247796122521476,
+       "ordinal": 24,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 8681529328570244,
+       "ordinal": 25,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5127907747598212,
+       "ordinal": 26,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 2876107933912964,
+       "ordinal": 27,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 7450076305461124,
+       "ordinal": 28,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 4002007840755588,
+       "ordinal": 29,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      }
+     ],
+     "rules": [
+      {
+       "actions": [
+        {
+         "actionType": "EDITABLE",
+         "fields": [
+          7379707561283460
+         ],
+         "id": "31d49f40-b367-49e1-aa64-ef78d419a57d"
+        },
+        {
+         "actionType": "READ_ONLY",
+         "fields": [
+          5127907747598212,
+          2876107933912964
+         ],
+         "id": "cc0521d9-00e3-4c63-b613-fbc7c09ea946"
+        }
+       ],
+       "criteria": {
+        "columnId": 7555629421727620,
+        "comparator": "HAS_ANY_OF",
+        "options": [
+         "KMV-P"
+        ]
+       },
+       "disabled": false,
+       "name": "Design",
+       "hidden": false,
+       "id": "5ba073b5-7d57-4f7b-8fa3-c22874c6cb4b"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "ee083077-60d7-4c87-ad90-6efe3dd45327",
+  "name": "PROJECT KMV 2.0 - PERMITS",
+  "url": "https://app.smartsheet.com/dynamicview/views/ee083077-60d7-4c87-ad90-6efe3dd45327",
+  "source": {
+   "type": "SHEET",
+   "id": 1979884168761220,
+   "name": "PROJECT KMV 2.0 (Prototype)"
+  },
+  "shares": [
+   {
+    "level": "OWNER",
+    "person": true
+   }
+  ],
+  "readable": {
+   "user_column": null,
+   "sheet_filter_id": "6569486804799364",
+   "new_rows": true,
+   "comments": {
+    "show": true,
+    "add": true,
+    "notify": "SOURCE_SHEET"
+   },
+   "attachments": {
+    "show": true,
+    "add": true
+   },
+   "export_csv": true,
+   "table": [
+    "Priority",
+    "Tracking Project",
+    "Linked Tracking",
+    "Type of Project",
+    "Parent Project",
+    "Agency",
+    "Project Status",
+    "Permitting Team",
+    "Customer",
+    "Project Name"
+   ],
+   "panel": [
+    [
+     "Type of Project",
+     "req"
+    ],
+    [
+     "Parent Project",
+     "req"
+    ],
+    [
+     "Agency",
+     "req"
+    ],
+    [
+     "Permitting Team",
+     ""
+    ],
+    [
+     "Contractor",
+     ""
+    ],
+    [
+     "Records Needed",
+     ""
+    ],
+    [
+     "Records Owner",
+     ""
+    ],
+    [
+     "Project Status",
+     ""
+    ],
+    [
+     "Prepare Packages",
+     ""
+    ],
+    [
+     "Tracking Project",
+     "ro"
+    ],
+    [
+     "Project Name",
+     "ro"
+    ],
+    [
+     "Permit #",
+     "ro"
+    ],
+    [
+     "Permit Approved",
+     "ro"
+    ],
+    [
+     "Permit Expires",
+     "ro"
+    ]
+   ],
+   "rules": []
+  },
+  "raw": {
+   "create": {
+    "name": "PROJECT KMV 2.0 - PERMITS",
+    "viewSourceType": "SHEET",
+    "viewSourceId": 1979884168761220
+   },
+   "put": {
+    "name": "PROJECT KMV 2.0 - PERMITS",
+    "config": {
+     "displayComments": true,
+     "canAddComments": true,
+     "displayAttachments": true,
+     "canAddAttachments": true,
+     "commentNotificationTarget": "SOURCE_SHEET",
+     "intakeSheetId": 1979884168761220,
+     "canDownload": true,
+     "displayedFields": [
+      {
+       "type": "PICKLIST",
+       "ordinal": 0,
+       "columnId": 1926129887514500
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 1,
+       "columnId": 8681529328570244
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 2,
+       "columnId": 518755003961220
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 3,
+       "columnId": 7555629421727620
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 4,
+       "columnId": 2321081121410948
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 5,
+       "columnId": 3439057887334276
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 6,
+       "columnId": 6816757607862148
+      },
+      {
+       "type": "CONTACT_LIST",
+       "ordinal": 7,
+       "columnId": 3720532864044932
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 8,
+       "columnId": 6148254538174340
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 9,
+       "columnId": 5022354631331716
+      }
+     ],
+     "userColumnId": null,
+     "sheetFilterId": "6569486804799364"
+    },
+    "form": {
+     "fields": [
+      {
+       "columnId": 7555629421727620,
+       "ordinal": 0,
+       "required": true,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 2321081121410948,
+       "ordinal": 1,
+       "required": true,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3439057887334276,
+       "ordinal": 2,
+       "required": true,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3720532864044932,
+       "ordinal": 3,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1468733050359684,
+       "ordinal": 4,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 7942657514704772,
+       "ordinal": 5,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 624308120227716,
+       "ordinal": 6,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6816757607862148,
+       "ordinal": 7,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5831595189374852,
+       "ordinal": 8,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 8681529328570244,
+       "ordinal": 9,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5022354631331716,
+       "ordinal": 10,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 6253807654440836,
+       "ordinal": 11,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 6676020119506820,
+       "ordinal": 12,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 8927819933192068,
+       "ordinal": 13,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      }
+     ],
+     "rules": []
+    }
+   }
+  }
+ },
+ {
+  "id": "3c643074-3b7d-4d97-a03a-683b7d1ccdab",
+  "name": "PROJECT KMV 2.0 - DESIGN",
+  "url": "https://app.smartsheet.com/dynamicview/views/3c643074-3b7d-4d97-a03a-683b7d1ccdab",
+  "source": {
+   "type": "REPORT",
+   "id": 3039907867217796,
+   "name": "KMV 2.0 | Design Projects"
+  },
+  "shares": [
+   {
+    "level": "OWNER",
+    "person": true
+   },
+   {
+    "level": "USER",
+    "group": "DV Designers"
+   }
+  ],
+  "readable": {
+   "user_column": "Designers",
+   "sheet_filter_id": null,
+   "new_rows": false,
+   "comments": {
+    "show": true,
+    "add": false,
+    "notify": "SOURCE_SHEET"
+   },
+   "attachments": {
+    "show": true,
+    "add": false
+   },
+   "export_csv": false,
+   "table": [
+    "Tracking Project",
+    "Linked Tracking",
+    "Project Name",
+    "Customer",
+    "Type of Project",
+    "Project Status",
+    "Records Status",
+    "Design Ticket",
+    "Mile Post",
+    "Drawing Due Date",
+    "QC IN",
+    "QC OUT",
+    "Design Completed",
+    "Total Footage"
+   ],
+   "panel": [
+    [
+     "Tracking Project",
+     "ro"
+    ],
+    [
+     "Project Name",
+     "ro"
+    ],
+    [
+     "Customer",
+     "ro"
+    ],
+    [
+     "Type of Project",
+     "ro"
+    ],
+    [
+     "Date Received",
+     "ro"
+    ],
+    [
+     "Records Status",
+     "ro"
+    ],
+    [
+     "Design Ticket",
+     "ro"
+    ],
+    [
+     "Mile Post",
+     "ro"
+    ],
+    [
+     "Project Status",
+     ""
+    ],
+    [
+     "Drawing Due Date",
+     ""
+    ],
+    [
+     "Survey Completed",
+     ""
+    ],
+    [
+     "QC IN",
+     ""
+    ],
+    [
+     "QC OUT",
+     ""
+    ],
+    [
+     "Design Completed",
+     ""
+    ],
+    [
+     "Total Footage",
+     ""
+    ],
+    [
+     "UG",
+     ""
+    ],
+    [
+     "UG + Profile",
+     ""
+    ],
+    [
+     "ISP",
+     ""
+    ],
+    [
+     "Aerial",
+     ""
+    ]
+   ],
+   "rules": []
+  },
+  "raw": {
+   "create": {
+    "name": "PROJECT KMV 2.0 - DESIGN",
+    "viewSourceType": "REPORT",
+    "viewSourceId": 3039907867217796
+   },
+   "put": {
+    "name": "PROJECT KMV 2.0 - DESIGN",
+    "config": {
+     "displayComments": true,
+     "canAddComments": false,
+     "displayAttachments": true,
+     "canAddAttachments": false,
+     "commentNotificationTarget": "SOURCE_SHEET",
+     "userColumnId": 6655417228496772,
+     "canDownload": false,
+     "displayedFields": [
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 0,
+       "columnId": 1025917694283652
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 1,
+       "columnId": 8047195961724804
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 2,
+       "columnId": 5529517321654148
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 3,
+       "columnId": 3277717507968900
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 4,
+       "columnId": 7781317135339396
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 5,
+       "columnId": 2151817601126276
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 6,
+       "columnId": 3543596334354308
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 7,
+       "columnId": 5177673600765828
+      },
+      {
+       "type": "CHECKBOX",
+       "ordinal": 8,
+       "columnId": 2925873787080580
+      },
+      {
+       "type": "DATE",
+       "ordinal": 9,
+       "columnId": 8907217042182020
+      },
+      {
+       "type": "DATE",
+       "ordinal": 10,
+       "columnId": 4614723647344516
+      },
+      {
+       "type": "DATE",
+       "ordinal": 11,
+       "columnId": 2362923833659268
+      },
+      {
+       "type": "DATE",
+       "ordinal": 12,
+       "columnId": 6866523461029764
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 13,
+       "columnId": 1237023926816644
+      }
+     ]
+    },
+    "form": {
+     "fields": [
+      {
+       "columnId": 1025917694283652,
+       "ordinal": 0,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5529517321654148,
+       "ordinal": 1,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 3277717507968900,
+       "ordinal": 2,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 7781317135339396,
+       "ordinal": 3,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 4403617414811524,
+       "ordinal": 4,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 3543596334354308,
+       "ordinal": 5,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5177673600765828,
+       "ordinal": 6,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 2925873787080580,
+       "ordinal": 7,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 2151817601126276,
+       "ordinal": 8,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 8907217042182020,
+       "ordinal": 9,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 111124019974020,
+       "ordinal": 10,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 4614723647344516,
+       "ordinal": 11,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 2362923833659268,
+       "ordinal": 12,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6866523461029764,
+       "ordinal": 13,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1237023926816644,
+       "ordinal": 14,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5740623554187140,
+       "ordinal": 15,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3488823740501892,
+       "ordinal": 16,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 7992423367872388,
+       "ordinal": 17,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 674073973395332,
+       "ordinal": 18,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      }
+     ],
+     "rules": []
+    }
+   }
+  }
+ },
+ {
+  "id": "528b4eea-d54d-47a4-ad8f-330ffb27d0f9",
+  "name": "PROJECT KMV 2.0 - DESIGN COORDINATION",
+  "url": "https://app.smartsheet.com/dynamicview/views/528b4eea-d54d-47a4-ad8f-330ffb27d0f9",
+  "source": {
+   "type": "SHEET",
+   "id": 1979884168761220,
+   "name": "PROJECT KMV 2.0 (Prototype)"
+  },
+  "shares": [
+   {
+    "level": "OWNER",
+    "person": true
+   }
+  ],
+  "readable": {
+   "user_column": null,
+   "sheet_filter_id": "2065887177428868",
+   "new_rows": false,
+   "comments": {
+    "show": true,
+    "add": true,
+    "notify": "SOURCE_SHEET"
+   },
+   "attachments": {
+    "show": true,
+    "add": true
+   },
+   "export_csv": true,
+   "table": [
+    "Tracking Project",
+    "Customer",
+    "Project Name",
+    "Task",
+    "Project Status",
+    "Date Received",
+    "Drawing Due Date",
+    "Project # Days",
+    "QC IN",
+    "QC # Days",
+    "Designers",
+    "Permitting Team"
+   ],
+   "panel": [
+    [
+     "Tracking Project",
+     "ro"
+    ],
+    [
+     "Project Name",
+     "ro"
+    ],
+    [
+     "Customer",
+     "ro"
+    ],
+    [
+     "Task",
+     "ro"
+    ],
+    [
+     "Date Received",
+     "ro"
+    ],
+    [
+     "Project # Days",
+     "ro"
+    ],
+    [
+     "Project Address",
+     "ro"
+    ],
+    [
+     "City",
+     "ro"
+    ],
+    [
+     "County",
+     "ro"
+    ],
+    [
+     "Permitting Team",
+     "ro"
+    ],
+    [
+     "Designers",
+     ""
+    ],
+    [
+     "Drawing Due Date",
+     ""
+    ],
+    [
+     "Project Status",
+     ""
+    ],
+    [
+     "Survey Completed",
+     ""
+    ],
+    [
+     "Design Completed",
+     ""
+    ],
+    [
+     "QC IN",
+     ""
+    ],
+    [
+     "QC OUT",
+     ""
+    ],
+    [
+     "QC # Days",
+     "ro"
+    ]
+   ],
+   "rules": []
+  },
+  "raw": {
+   "create": {
+    "name": "PROJECT KMV 2.0 - DESIGN COORDINATION",
+    "viewSourceType": "SHEET",
+    "viewSourceId": 1979884168761220
+   },
+   "put": {
+    "name": "PROJECT KMV 2.0 - DESIGN COORDINATION",
+    "config": {
+     "displayComments": true,
+     "canAddComments": true,
+     "displayAttachments": true,
+     "canAddAttachments": true,
+     "commentNotificationTarget": "SOURCE_SHEET",
+     "displayedFields": [
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 0,
+       "columnId": 8681529328570244
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 1,
+       "columnId": 6148254538174340
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 2,
+       "columnId": 5022354631331716
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 3,
+       "columnId": 4177929701199748
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 4,
+       "columnId": 6816757607862148
+      },
+      {
+       "type": "DATE",
+       "ordinal": 5,
+       "columnId": 8400054351859588
+      },
+      {
+       "type": "DATE",
+       "ordinal": 6,
+       "columnId": 1081704957382532
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 7,
+       "columnId": 5585304584753028
+      },
+      {
+       "type": "DATE",
+       "ordinal": 8,
+       "columnId": 3333504771067780
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 9,
+       "columnId": 2207604864225156
+      },
+      {
+       "type": "MULTI_CONTACT_LIST",
+       "ordinal": 10,
+       "columnId": 5972332677730180
+      },
+      {
+       "type": "CONTACT_LIST",
+       "ordinal": 11,
+       "columnId": 3720532864044932
+      }
+     ],
+     "sheetFilterId": "2065887177428868",
+     "intakeSheetId": null,
+     "canDownload": true,
+     "userColumnId": null
+    },
+    "form": {
+     "fields": [
+      {
+       "columnId": 8681529328570244,
+       "ordinal": 0,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5022354631331716,
+       "ordinal": 1,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 6148254538174340,
+       "ordinal": 2,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 4177929701199748,
+       "ordinal": 3,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 8400054351859588,
+       "ordinal": 4,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5585304584753028,
+       "ordinal": 5,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 2770554817646468,
+       "ordinal": 6,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 7274154445016964,
+       "ordinal": 7,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 1644654910803844,
+       "ordinal": 8,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 3720532864044932,
+       "ordinal": 9,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5972332677730180,
+       "ordinal": 10,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1081704957382532,
+       "ordinal": 11,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6816757607862148,
+       "ordinal": 12,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6711204491595652,
+       "ordinal": 13,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 8963004305280900,
+       "ordinal": 14,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3333504771067780,
+       "ordinal": 15,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 7837104398438276,
+       "ordinal": 16,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 2207604864225156,
+       "ordinal": 17,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      }
+     ],
+     "rules": []
+    }
+   }
+  }
+ },
+ {
+  "id": "1535739e-1eda-43c3-9ffa-4a2498306dd9",
+  "name": "PROJECT KMV 2.0 - PERMITS TEAM",
+  "url": "https://app.smartsheet.com/dynamicview/views/1535739e-1eda-43c3-9ffa-4a2498306dd9",
+  "source": {
+   "type": "SHEET",
+   "id": 3435959686483844,
+   "name": "Permits (Prototype)"
+  },
+  "shares": [
+   {
+    "level": "OWNER",
+    "person": true
+   },
+   {
+    "level": "USER",
+    "group": "DV Permit Team"
+   }
+  ],
+  "readable": {
+   "user_column": "Permitting Team",
+   "sheet_filter_id": null,
+   "new_rows": false,
+   "comments": {
+    "show": true,
+    "add": true,
+    "notify": "SOURCE_SHEET"
+   },
+   "attachments": {
+    "show": true,
+    "add": true
+   },
+   "export_csv": false,
+   "table": [
+    "Tracking Project",
+    "Linked Tracking",
+    "Type of Project",
+    "Agency",
+    "Permit Status",
+    "Revision Stage",
+    "Project Name",
+    "Submitted Date",
+    "Permit #",
+    "Permit Expires"
+   ],
+   "panel": [
+    [
+     "Tracking Project",
+     "ro"
+    ],
+    [
+     "Linked Tracking",
+     "ro"
+    ],
+    [
+     "Type of Project",
+     "ro"
+    ],
+    [
+     "Agency",
+     "ro"
+    ],
+    [
+     "Customer",
+     "ro"
+    ],
+    [
+     "Project Name",
+     "ro"
+    ],
+    [
+     "Project Address",
+     "ro"
+    ],
+    [
+     "City",
+     "ro"
+    ],
+    [
+     "Design Ticket",
+     "ro"
+    ],
+    [
+     "Mile Post",
+     "ro"
+    ],
+    [
+     "Designers",
+     "ro"
+    ],
+    [
+     "Date Received",
+     "ro"
+    ],
+    [
+     "PM Approval Date",
+     "ro"
+    ],
+    [
+     "Revision Stage",
+     "ro"
+    ],
+    [
+     "LT",
+     ""
+    ],
+    [
+     "App Sent to Contractor",
+     ""
+    ],
+    [
+     "App Returned from Contractor",
+     ""
+    ],
+    [
+     "Submitted Date",
+     ""
+    ],
+    [
+     "Runner Submitting",
+     ""
+    ],
+    [
+     "1st Revision Req",
+     ""
+    ],
+    [
+     "1st Revision Completed",
+     ""
+    ],
+    [
+     "Permit 1st Resubmitted",
+     ""
+    ],
+    [
+     "2nd Revision Req",
+     ""
+    ],
+    [
+     "2nd Revision Completed",
+     ""
+    ],
+    [
+     "Permit 2nd Resubmitted",
+     ""
+    ],
+    [
+     "Runner Pick up",
+     ""
+    ],
+    [
+     "Permit #",
+     ""
+    ],
+    [
+     "Permit Approved",
+     ""
+    ],
+    [
+     "Permit Expires",
+     ""
+    ],
+    [
+     "Permit Fee",
+     ""
+    ],
+    [
+     "Permit Status",
+     ""
+    ]
+   ],
+   "rules": [
+    {
+     "name": "Permit",
+     "when": [
+      "Type of Project",
+      "HAS_ANY_OF",
+      [
+       "KMV-Permit",
+       "KMV-Line",
+       "KMV-Miscellaneous"
+      ]
+     ],
+     "actions": [
+      [
+       "EDITABLE",
+       [
+        "LT",
+        "App Sent to Contractor",
+        "App Returned from Contractor",
+        "Submitted Date",
+        "Runner Submitting",
+        "Runner Pick up",
+        "Permit #",
+        "Permit Approved",
+        "Permit Expires",
+        "Permit Fee",
+        "Permit Status"
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "1st revision",
+     "when": [
+      "Revision Stage",
+      "HAS_ANY_OF",
+      [
+       "1st Revision",
+       "2nd Revision"
+      ]
+     ],
+     "actions": [
+      [
+       "EDITABLE",
+       [
+        "1st Revision Req",
+        "1st Revision Completed",
+        "Permit 1st Resubmitted"
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "2nd revision",
+     "when": [
+      "Revision Stage",
+      "HAS_ANY_OF",
+      [
+       "2nd Revision"
+      ]
+     ],
+     "actions": [
+      [
+       "EDITABLE",
+       [
+        "2nd Revision Req",
+        "2nd Revision Completed",
+        "Permit 2nd Resubmitted"
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Project",
+     "when": [
+      "Type of Project",
+      "HAS_ANY_OF",
+      [
+       "KMV-Miscellaneous"
+      ]
+     ],
+     "actions": [
+      [
+       "EDITABLE",
+       [
+        "Permit Status"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "raw": {
+   "create": {
+    "name": "PROJECT KMV 2.0 - PERMITS TEAM",
+    "viewSourceType": "SHEET",
+    "viewSourceId": 3435959686483844
+   },
+   "put": {
+    "name": "PROJECT KMV 2.0 - PERMITS TEAM",
+    "config": {
+     "displayComments": true,
+     "canAddComments": true,
+     "displayAttachments": true,
+     "canAddAttachments": true,
+     "commentNotificationTarget": "SOURCE_SHEET",
+     "userColumnId": 5328545534218116,
+     "canDownload": false,
+     "displayedFields": [
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 0,
+       "columnId": 7392099481456516
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 1,
+       "columnId": 2460393955692420
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 2,
+       "columnId": 8143295301324676
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 3,
+       "columnId": 824945906847620
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 4,
+       "columnId": 3076745720532868
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 5,
+       "columnId": 3858057179991940
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 6,
+       "columnId": 1950845813690244
+      },
+      {
+       "type": "DATE",
+       "ordinal": 7,
+       "columnId": 1106420883558276
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 8,
+       "columnId": 5099847115640708
+      },
+      {
+       "type": "DATE",
+       "ordinal": 9,
+       "columnId": 1722147395112836
+      }
+     ]
+    },
+    "form": {
+     "fields": [
+      {
+       "columnId": 7392099481456516,
+       "ordinal": 0,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 2460393955692420,
+       "ordinal": 1,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 8143295301324676,
+       "ordinal": 2,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 824945906847620,
+       "ordinal": 3,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 7580345347903364,
+       "ordinal": 4,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 1950845813690244,
+       "ordinal": 5,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 6454445441060740,
+       "ordinal": 6,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 4202645627375492,
+       "ordinal": 7,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 543470930136964,
+       "ordinal": 8,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5047070557507460,
+       "ordinal": 9,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 2795270743822212,
+       "ordinal": 10,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 1669370836979588,
+       "ordinal": 11,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 6172970464350084,
+       "ordinal": 12,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 3858057179991940,
+       "ordinal": 13,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 3921170650664836,
+       "ordinal": 14,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3358220697243524,
+       "ordinal": 15,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 7861820324614020,
+       "ordinal": 16,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1106420883558276,
+       "ordinal": 17,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6735920417771396,
+       "ordinal": 18,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 4484120604086148,
+       "ordinal": 19,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 8987720231456644,
+       "ordinal": 20,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 4536897162219396,
+       "ordinal": 21,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6788696975904644,
+       "ordinal": 22,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1159197441691524,
+       "ordinal": 23,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3410997255376772,
+       "ordinal": 24,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 596247488270212,
+       "ordinal": 25,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5099847115640708,
+       "ordinal": 26,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 2848047301955460,
+       "ordinal": 27,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1722147395112836,
+       "ordinal": 28,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6225747022483332,
+       "ordinal": 29,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3076745720532868,
+       "ordinal": 30,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      }
+     ],
+     "rules": [
+      {
+       "actions": [
+        {
+         "actionType": "EDITABLE",
+         "fields": [
+          3921170650664836,
+          3358220697243524,
+          7861820324614020,
+          1106420883558276,
+          6735920417771396,
+          596247488270212,
+          5099847115640708,
+          2848047301955460,
+          1722147395112836,
+          6225747022483332,
+          3076745720532868
+         ],
+         "id": "9ac51686-b6ce-42d9-b895-64f0268b3549"
+        }
+       ],
+       "criteria": {
+        "columnId": 8143295301324676,
+        "comparator": "HAS_ANY_OF",
+        "options": [
+         "KMV-Permit",
+         "KMV-Line",
+         "KMV-Miscellaneous"
+        ]
+       },
+       "disabled": false,
+       "name": "Permit",
+       "hidden": false,
+       "id": "150bea0b-abf3-437b-9e9f-f54deb100e19"
+      },
+      {
+       "actions": [
+        {
+         "actionType": "EDITABLE",
+         "fields": [
+          4484120604086148,
+          8987720231456644,
+          4536897162219396
+         ],
+         "id": "b7d7a430-8ef5-403a-b901-b1b18aeb9655"
+        }
+       ],
+       "criteria": {
+        "columnId": 3858057179991940,
+        "comparator": "HAS_ANY_OF",
+        "options": [
+         "1st Revision",
+         "2nd Revision"
+        ]
+       },
+       "disabled": false,
+       "name": "1st revision",
+       "hidden": false,
+       "id": "c622f0ea-38e7-4ec7-a4f7-63942d1efaf8"
+      },
+      {
+       "actions": [
+        {
+         "actionType": "EDITABLE",
+         "fields": [
+          6788696975904644,
+          1159197441691524,
+          3410997255376772
+         ],
+         "id": "bdc4fcfc-fa5b-41f2-a2f3-d2c3212d8c29"
+        }
+       ],
+       "criteria": {
+        "columnId": 3858057179991940,
+        "comparator": "HAS_ANY_OF",
+        "options": [
+         "2nd Revision"
+        ]
+       },
+       "disabled": false,
+       "name": "2nd revision",
+       "hidden": false,
+       "id": "21c1778a-1db1-4736-9978-8bf0d1155856"
+      },
+      {
+       "actions": [
+        {
+         "actionType": "EDITABLE",
+         "fields": [
+          3076745720532868
+         ],
+         "id": "bb01affa-bf38-4f89-bf45-bb423e09b919"
+        }
+       ],
+       "criteria": {
+        "columnId": 8143295301324676,
+        "comparator": "HAS_ANY_OF",
+        "options": [
+         "KMV-Miscellaneous"
+        ]
+       },
+       "disabled": false,
+       "name": "Project",
+       "hidden": false,
+       "id": "463353ad-8941-4fb9-a842-22757a3011a5"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "59309a5c-a33f-4b68-8464-bcdfe765fe26",
+  "name": "PROJECT KMV 2.0 - MOT & PACKAGES",
+  "url": "https://app.smartsheet.com/dynamicview/views/59309a5c-a33f-4b68-8464-bcdfe765fe26",
+  "source": {
+   "type": "SHEET",
+   "id": 2866571577085828,
+   "name": "MOT & Packages (Prototype)"
+  },
+  "shares": [
+   {
+    "level": "USER",
+    "person": true
+   },
+   {
+    "level": "OWNER",
+    "person": true
+   },
+   {
+    "level": "USER",
+    "person": true
+   },
+   {
+    "level": "USER",
+    "person": true
+   }
+  ],
+  "readable": {
+   "user_column": null,
+   "sheet_filter_id": null,
+   "new_rows": false,
+   "comments": {
+    "show": true,
+    "add": true,
+    "notify": "SOURCE_SHEET"
+   },
+   "attachments": {
+    "show": true,
+    "add": true
+   },
+   "export_csv": false,
+   "table": [
+    "Tracking Project",
+    "Linked Tracking",
+    "Agency",
+    "Row Type",
+    "Project Name",
+    "MOT Status",
+    "Prepare Packages Request",
+    "Prepare Packages Completed",
+    "Design MOT Request",
+    "Design MOT Completed"
+   ],
+   "panel": [
+    [
+     "Tracking Project",
+     "ro"
+    ],
+    [
+     "Linked Tracking",
+     "ro"
+    ],
+    [
+     "Row Type",
+     "ro"
+    ],
+    [
+     "Agency",
+     "ro"
+    ],
+    [
+     "Customer",
+     "ro"
+    ],
+    [
+     "Project Name",
+     "ro"
+    ],
+    [
+     "City",
+     "ro"
+    ],
+    [
+     "Designers",
+     "ro"
+    ],
+    [
+     "Prepare Packages Request",
+     ""
+    ],
+    [
+     "Prepare Packages QC",
+     ""
+    ],
+    [
+     "Prepare Packages Completed",
+     ""
+    ],
+    [
+     "Design MOT Request",
+     ""
+    ],
+    [
+     "Design MOT QC",
+     ""
+    ],
+    [
+     "Design MOT Completed",
+     ""
+    ],
+    [
+     "Custom MOT",
+     ""
+    ],
+    [
+     "TYPICAL MOT",
+     ""
+    ],
+    [
+     "LT",
+     ""
+    ],
+    [
+     "Submitted Date",
+     ""
+    ],
+    [
+     "MOT Status",
+     ""
+    ]
+   ],
+   "rules": [
+    {
+     "name": "Package",
+     "when": [
+      "Row Type",
+      "HAS_ANY_OF",
+      [
+       "Package"
+      ]
+     ],
+     "actions": [
+      [
+       "EDITABLE",
+       [
+        "Prepare Packages Request",
+        "Prepare Packages QC",
+        "Prepare Packages Completed"
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "MOT",
+     "when": [
+      "Row Type",
+      "HAS_ANY_OF",
+      [
+       "MOT"
+      ]
+     ],
+     "actions": [
+      [
+       "EDITABLE",
+       [
+        "Design MOT Request",
+        "Design MOT QC",
+        "Design MOT Completed",
+        "Custom MOT",
+        "TYPICAL MOT",
+        "LT",
+        "Submitted Date"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "raw": {
+   "create": {
+    "name": "PROJECT KMV 2.0 - MOT & PACKAGES",
+    "viewSourceType": "SHEET",
+    "viewSourceId": 2866571577085828
+   },
+   "put": {
+    "name": "PROJECT KMV 2.0 - MOT & PACKAGES",
+    "config": {
+     "displayComments": true,
+     "canAddComments": true,
+     "displayAttachments": true,
+     "canAddAttachments": true,
+     "commentNotificationTarget": "SOURCE_SHEET",
+     "displayedFields": [
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 0,
+       "columnId": 3893087470129028
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 1,
+       "columnId": 5558755445739396
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 2,
+       "columnId": 1078337703022468
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 3,
+       "columnId": 8396687097499524
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 4,
+       "columnId": 2204237609865092
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 5,
+       "columnId": 3330137516707716
+      },
+      {
+       "type": "DATE",
+       "ordinal": 6,
+       "columnId": 1183890819288964
+      },
+      {
+       "type": "DATE",
+       "ordinal": 7,
+       "columnId": 3435690632974212
+      },
+      {
+       "type": "DATE",
+       "ordinal": 8,
+       "columnId": 620940865867652
+      },
+      {
+       "type": "DATE",
+       "ordinal": 9,
+       "columnId": 2872740679552900
+      }
+     ],
+     "userColumnId": null,
+     "canDownload": false
+    },
+    "form": {
+     "fields": [
+      {
+       "columnId": 3893087470129028,
+       "ordinal": 0,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5558755445739396,
+       "ordinal": 1,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 8396687097499524,
+       "ordinal": 2,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 1078337703022468,
+       "ordinal": 3,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 7833737144078212,
+       "ordinal": 4,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 2204237609865092,
+       "ordinal": 5,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 4456037423550340,
+       "ordinal": 6,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 57990912446340,
+       "ordinal": 7,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 1183890819288964,
+       "ordinal": 8,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5687490446659460,
+       "ordinal": 9,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3435690632974212,
+       "ordinal": 10,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 620940865867652,
+       "ordinal": 11,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5124540493238148,
+       "ordinal": 12,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 2872740679552900,
+       "ordinal": 13,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1746840772710276,
+       "ordinal": 14,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6250440400080772,
+       "ordinal": 15,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3998640586395524,
+       "ordinal": 16,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 8502240213766020,
+       "ordinal": 17,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3330137516707716,
+       "ordinal": 18,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      }
+     ],
+     "rules": [
+      {
+       "actions": [
+        {
+         "actionType": "EDITABLE",
+         "fields": [
+          1183890819288964,
+          5687490446659460,
+          3435690632974212
+         ],
+         "id": "6aa75e25-78ff-4e6f-8105-85b259e96324"
+        }
+       ],
+       "criteria": {
+        "columnId": 8396687097499524,
+        "comparator": "HAS_ANY_OF",
+        "options": [
+         "Package"
+        ]
+       },
+       "disabled": false,
+       "name": "Package",
+       "hidden": false,
+       "id": "1c7a2d20-13d3-43ad-9184-8491c38c9bd9"
+      },
+      {
+       "actions": [
+        {
+         "actionType": "EDITABLE",
+         "fields": [
+          620940865867652,
+          5124540493238148,
+          2872740679552900,
+          1746840772710276,
+          6250440400080772,
+          3998640586395524,
+          8502240213766020
+         ],
+         "id": "8da0dbcc-69aa-4aca-bce8-a7298950668b"
+        }
+       ],
+       "criteria": {
+        "columnId": 8396687097499524,
+        "comparator": "HAS_ANY_OF",
+        "options": [
+         "MOT"
+        ]
+       },
+       "disabled": false,
+       "name": "MOT",
+       "hidden": false,
+       "id": "d8b268a6-dd2e-4332-a8ec-1723ffaaa4c9"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "b53989d4-0e44-4aab-8bc3-a8e763aab856",
+  "name": "PROJECT KMV 2.0 - RECORDS",
+  "url": "https://app.smartsheet.com/dynamicview/views/b53989d4-0e44-4aab-8bc3-a8e763aab856",
+  "source": {
+   "type": "SHEET",
+   "id": 3471473697312644,
+   "name": "Records Requests (Prototype)"
+  },
+  "shares": [
+   {
+    "level": "OWNER",
+    "person": true
+   },
+   {
+    "level": "USER",
+    "person": true
+   },
+   {
+    "level": "USER",
+    "group": "DV Permit Team"
+   }
+  ],
+  "readable": {
+   "user_column": "Records Owner",
+   "sheet_filter_id": null,
+   "new_rows": false,
+   "comments": {
+    "show": true,
+    "add": true,
+    "notify": "SOURCE_SHEET"
+   },
+   "attachments": {
+    "show": true,
+    "add": true
+   },
+   "export_csv": false,
+   "table": [
+    "Tracking Project",
+    "Linked Tracking",
+    "Project Name",
+    "Agency",
+    "Records Status",
+    "Record Request",
+    "Reminder Sent",
+    "Record Received"
+   ],
+   "panel": [
+    [
+     "Tracking Project",
+     "ro"
+    ],
+    [
+     "Customer",
+     "ro"
+    ],
+    [
+     "Agency",
+     "ro"
+    ],
+    [
+     "Project Name",
+     "ro"
+    ],
+    [
+     "Project Address",
+     "ro"
+    ],
+    [
+     "City",
+     "ro"
+    ],
+    [
+     "County",
+     "ro"
+    ],
+    [
+     "Date Received",
+     "ro"
+    ],
+    [
+     "Request Type",
+     ""
+    ],
+    [
+     "Send Method",
+     ""
+    ],
+    [
+     "Record Request",
+     ""
+    ],
+    [
+     "Reminder Sent",
+     ""
+    ],
+    [
+     "LT Records",
+     ""
+    ],
+    [
+     "PRR #",
+     ""
+    ],
+    [
+     "Future Project #",
+     ""
+    ],
+    [
+     "Security Key",
+     ""
+    ],
+    [
+     "Record Received",
+     ""
+    ],
+    [
+     "Records Status",
+     ""
+    ],
+    [
+     "Record Box",
+     ""
+    ]
+   ],
+   "rules": [
+    {
+     "name": "VK-39",
+     "when": [
+      "Request Type",
+      "HAS_ANY_OF",
+      [
+       "PRR"
+      ]
+     ],
+     "actions": [
+      [
+       "EDITABLE",
+       [
+        "PRR #",
+        "Security Key"
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "FP",
+     "when": [
+      "Request Type",
+      "HAS_ANY_OF",
+      [
+       "Future Project"
+      ]
+     ],
+     "actions": [
+      [
+       "EDITABLE",
+       [
+        "Future Project #"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "raw": {
+   "create": {
+    "name": "PROJECT KMV 2.0 - RECORDS",
+    "viewSourceType": "SHEET",
+    "viewSourceId": 3471473697312644
+   },
+   "put": {
+    "name": "PROJECT KMV 2.0 - RECORDS",
+    "config": {
+     "displayComments": true,
+     "canAddComments": true,
+     "displayAttachments": true,
+     "canAddAttachments": true,
+     "commentNotificationTarget": "SOURCE_SHEET",
+     "displayedFields": [
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 0,
+       "columnId": 7289616327282564
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 1,
+       "columnId": 3627419248136068
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 2,
+       "columnId": 3911916606754692
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 3,
+       "columnId": 6163716420439940
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 4,
+       "columnId": 5653543025151876
+      },
+      {
+       "type": "DATE",
+       "ordinal": 5,
+       "columnId": 4474866560176004
+      },
+      {
+       "type": "DATE",
+       "ordinal": 6,
+       "columnId": 8978466187546500
+      },
+      {
+       "type": "DATE",
+       "ordinal": 7,
+       "columnId": 1149943397781380
+      }
+     ],
+     "userColumnId": 7852566280703876,
+     "canDownload": false
+    },
+    "form": {
+     "fields": [
+      {
+       "columnId": 7289616327282564,
+       "ordinal": 0,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 1660116793069444,
+       "ordinal": 1,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 6163716420439940,
+       "ordinal": 2,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 3911916606754692,
+       "ordinal": 3,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 8415516234125188,
+       "ordinal": 4,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 1097166839648132,
+       "ordinal": 5,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5600766467018628,
+       "ordinal": 6,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 3348966653333380,
+       "ordinal": 7,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 2223066746490756,
+       "ordinal": 8,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6726666373861252,
+       "ordinal": 9,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 4474866560176004,
+       "ordinal": 10,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 8978466187546500,
+       "ordinal": 11,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 24043490938756,
+       "ordinal": 12,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 2275843304624004,
+       "ordinal": 13,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 4527643118309252,
+       "ordinal": 14,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6779442931994500,
+       "ordinal": 15,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1149943397781380,
+       "ordinal": 16,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5653543025151876,
+       "ordinal": 17,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3401743211466628,
+       "ordinal": 18,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      }
+     ],
+     "rules": [
+      {
+       "actions": [
+        {
+         "actionType": "EDITABLE",
+         "fields": [
+          2275843304624004,
+          6779442931994500
+         ],
+         "id": "f26b795a-f47c-41d6-b99d-bd72a1b2d2bd"
+        }
+       ],
+       "criteria": {
+        "columnId": 2223066746490756,
+        "comparator": "HAS_ANY_OF",
+        "options": [
+         "PRR"
+        ]
+       },
+       "disabled": false,
+       "name": "VK-39",
+       "hidden": false,
+       "id": "d85f5093-3f66-4fb1-af1c-0bb5ce2ee061"
+      },
+      {
+       "actions": [
+        {
+         "actionType": "EDITABLE",
+         "fields": [
+          4527643118309252
+         ],
+         "id": "f83b365c-45b8-4124-a185-bc0769cc5f4e"
+        }
+       ],
+       "criteria": {
+        "columnId": 2223066746490756,
+        "comparator": "HAS_ANY_OF",
+        "options": [
+         "Future Project"
+        ]
+       },
+       "disabled": false,
+       "name": "FP",
+       "hidden": false,
+       "id": "f79eebf3-3560-4af9-967b-48389c18f07f"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "9b0a278a-354e-4094-912a-86a3bebb0c6b",
+  "name": "PROJECT KMV 2.0 - BILLING",
+  "url": "https://app.smartsheet.com/dynamicview/views/9b0a278a-354e-4094-912a-86a3bebb0c6b",
+  "source": {
+   "type": "SHEET",
+   "id": 4630718656499588,
+   "name": "Billing (Prototype)"
+  },
+  "shares": [
+   {
+    "level": "OWNER",
+    "person": true
+   }
+  ],
+  "readable": {
+   "user_column": null,
+   "sheet_filter_id": null,
+   "new_rows": false,
+   "comments": {
+    "show": true,
+    "add": true,
+    "notify": "SOURCE_SHEET"
+   },
+   "attachments": {
+    "show": true,
+    "add": true
+   },
+   "export_csv": false,
+   "table": [
+    "Tracking Project",
+    "Linked Tracking",
+    "Row Type",
+    "Customer",
+    "Project Name",
+    "Invoice Status",
+    "Purchase Orden",
+    "Invoice Sent",
+    "Invoice Paid"
+   ],
+   "panel": [
+    [
+     "Tracking Project",
+     "ro"
+    ],
+    [
+     "Type of Project",
+     "ro"
+    ],
+    [
+     "Customer",
+     "ro"
+    ],
+    [
+     "Project Name",
+     "ro"
+    ],
+    [
+     "Project Address",
+     "ro"
+    ],
+    [
+     "County",
+     "ro"
+    ],
+    [
+     "Agency",
+     "ro"
+    ],
+    [
+     "Contractor",
+     "ro"
+    ],
+    [
+     "Construction Manager",
+     "ro"
+    ],
+    [
+     "PM Approval Date",
+     "ro"
+    ],
+    [
+     "Project Status",
+     "ro"
+    ],
+    [
+     "Custom MOT",
+     "ro"
+    ],
+    [
+     "TYPICAL MOT",
+     "ro"
+    ],
+    [
+     "Additional Site Survey",
+     "ro"
+    ],
+    [
+     "Survey Certified",
+     "ro"
+    ],
+    [
+     "Tone Locating",
+     "ro"
+    ],
+    [
+     "Sonde FTG",
+     "ro"
+    ],
+    [
+     "GPR",
+     "ro"
+    ],
+    [
+     "Permit #",
+     "ro"
+    ],
+    [
+     "Permit Fee",
+     "ro"
+    ],
+    [
+     "Stamp And Signatures #",
+     "ro"
+    ],
+    [
+     "Total Footage",
+     ""
+    ],
+    [
+     "UG",
+     ""
+    ],
+    [
+     "UG + Profile",
+     ""
+    ],
+    [
+     "ISP",
+     ""
+    ],
+    [
+     "Aerial",
+     ""
+    ],
+    [
+     "Purchase Orden",
+     ""
+    ],
+    [
+     "Invoice? GALP",
+     ""
+    ],
+    [
+     "Invoice? KMV",
+     ""
+    ],
+    [
+     "Customer invoice?",
+     ""
+    ],
+    [
+     "Invoice Completed (Galp)",
+     ""
+    ],
+    [
+     "PM Approval Invoice Date",
+     ""
+    ],
+    [
+     "Invoice Sent",
+     ""
+    ],
+    [
+     "Invoice Paid",
+     ""
+    ],
+    [
+     "Invoice Status",
+     "ro"
+    ]
+   ],
+   "rules": []
+  },
+  "raw": {
+   "create": {
+    "name": "PROJECT KMV 2.0 - BILLING",
+    "viewSourceType": "SHEET",
+    "viewSourceId": 4630718656499588
+   },
+   "put": {
+    "name": "PROJECT KMV 2.0 - BILLING",
+    "config": {
+     "displayComments": true,
+     "canAddComments": true,
+     "displayAttachments": true,
+     "canAddAttachments": true,
+     "commentNotificationTarget": "SOURCE_SHEET",
+     "displayedFields": [
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 0,
+       "columnId": 8738713127128964
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 1,
+       "columnId": 8004702276718468
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 2,
+       "columnId": 4216000291311492
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 3,
+       "columnId": 6467800104996740
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 4,
+       "columnId": 3230837872824196
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 5,
+       "columnId": 1119775547494276
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 6,
+       "columnId": 8297387453616004
+      },
+      {
+       "type": "DATE",
+       "ordinal": 7,
+       "columnId": 6186325128286084
+      },
+      {
+       "type": "DATE",
+       "ordinal": 8,
+       "columnId": 3934525314600836
+      }
+     ],
+     "canDownload": false,
+     "userColumnId": null
+    },
+    "form": {
+     "fields": [
+      {
+       "columnId": 8738713127128964,
+       "ordinal": 0,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 1541988012560260,
+       "ordinal": 1,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 6467800104996740,
+       "ordinal": 2,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 3230837872824196,
+       "ordinal": 3,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 7734437500194692,
+       "ordinal": 4,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 2104937965981572,
+       "ordinal": 5,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 4356737779666820,
+       "ordinal": 6,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 8860337407037316,
+       "ordinal": 7,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 6608537593352068,
+       "ordinal": 8,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 7312225035128708,
+       "ordinal": 9,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 8719599918681988,
+       "ordinal": 10,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 3653050337890180,
+       "ordinal": 11,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 3371575361179524,
+       "ordinal": 12,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 8156649965260676,
+       "ordinal": 13,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 838300570783620,
+       "ordinal": 14,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 3090100384468868,
+       "ordinal": 15,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 7593700011839364,
+       "ordinal": 16,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 7875174988550020,
+       "ordinal": 17,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 1964200477626244,
+       "ordinal": 18,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5341900198154116,
+       "ordinal": 19,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 275350617362308,
+       "ordinal": 20,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 4778950244732804,
+       "ordinal": 21,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 2527150431047556,
+       "ordinal": 22,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 7030750058418052,
+       "ordinal": 23,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1401250524204932,
+       "ordinal": 24,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5904850151575428,
+       "ordinal": 25,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 8297387453616004,
+       "ordinal": 26,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 979038059138948,
+       "ordinal": 27,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5060425221443460,
+       "ordinal": 28,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 2808625407758212,
+       "ordinal": 29,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 5482637686509444,
+       "ordinal": 30,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1682725500915588,
+       "ordinal": 31,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 6186325128286084,
+       "ordinal": 32,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 3934525314600836,
+       "ordinal": 33,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 1119775547494276,
+       "ordinal": 34,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      }
+     ],
+     "rules": []
+    }
+   }
+  }
+ },
+ {
+  "id": "4ddedf77-4834-45af-9aef-7a7e9d45a712",
+  "name": "PROJECT KMV 2.0 - DESIGN TICKETS",
+  "url": "https://app.smartsheet.com/dynamicview/views/4ddedf77-4834-45af-9aef-7a7e9d45a712",
+  "source": {
+   "type": "SHEET",
+   "id": 263146012102532,
+   "name": "Design Tickets (Prototype)"
+  },
+  "shares": [
+   {
+    "level": "OWNER",
+    "person": true
+   }
+  ],
+  "readable": {
+   "user_column": "DT Owner",
+   "sheet_filter_id": null,
+   "new_rows": false,
+   "comments": {
+    "show": true,
+    "add": true,
+    "notify": "SOURCE_SHEET"
+   },
+   "attachments": {
+    "show": true,
+    "add": true
+   },
+   "export_csv": false,
+   "table": [
+    "Tracking Project",
+    "Linked Tracking",
+    "Project Name",
+    "Customer",
+    "City",
+    "Design Ticket",
+    "Mile Post",
+    "Project Status",
+    "Date Received"
+   ],
+   "panel": [
+    [
+     "Design Ticket",
+     ""
+    ],
+    [
+     "Mile Post",
+     ""
+    ],
+    [
+     "Tracking Project",
+     "ro"
+    ],
+    [
+     "Project Name",
+     "ro"
+    ],
+    [
+     "Customer",
+     "ro"
+    ],
+    [
+     "Project Address",
+     "ro"
+    ],
+    [
+     "City",
+     "ro"
+    ],
+    [
+     "County",
+     "ro"
+    ],
+    [
+     "Date Received",
+     "ro"
+    ],
+    [
+     "Designers",
+     "ro"
+    ],
+    [
+     "Project Status",
+     "ro"
+    ]
+   ],
+   "rules": []
+  },
+  "raw": {
+   "create": {
+    "name": "PROJECT KMV 2.0 - DESIGN TICKETS",
+    "viewSourceType": "SHEET",
+    "viewSourceId": 263146012102532
+   },
+   "put": {
+    "name": "PROJECT KMV 2.0 - DESIGN TICKETS",
+    "config": {
+     "displayComments": true,
+     "canAddComments": true,
+     "displayAttachments": true,
+     "canAddAttachments": true,
+     "commentNotificationTarget": "SOURCE_SHEET",
+     "displayedFields": [
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 0,
+       "columnId": 4477491120738180
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 1,
+       "columnId": 6338611448156036
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 2,
+       "columnId": 1152567958343556
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 3,
+       "columnId": 6782067492556676
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 4,
+       "columnId": 3404367772028804
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 5,
+       "columnId": 26668051500932
+      },
+      {
+       "type": "CHECKBOX",
+       "ordinal": 6,
+       "columnId": 4530267678871428
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 7,
+       "columnId": 2278467865186180
+      },
+      {
+       "type": "DATE",
+       "ordinal": 8,
+       "columnId": 589618004922244
+      }
+     ],
+     "canDownload": false,
+     "userColumnId": 8981090748108676
+    },
+    "form": {
+     "fields": [
+      {
+       "columnId": 26668051500932,
+       "ordinal": 0,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 4530267678871428,
+       "ordinal": 1,
+       "required": false,
+       "readOnly": false,
+       "hidden": false
+      },
+      {
+       "columnId": 4477491120738180,
+       "ordinal": 2,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 1152567958343556,
+       "ordinal": 3,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 6782067492556676,
+       "ordinal": 4,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5656167585714052,
+       "ordinal": 5,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 3404367772028804,
+       "ordinal": 6,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 7907967399399300,
+       "ordinal": 7,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 589618004922244,
+       "ordinal": 8,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 5093217632292740,
+       "ordinal": 9,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      },
+      {
+       "columnId": 2278467865186180,
+       "ordinal": 10,
+       "required": false,
+       "readOnly": true,
+       "hidden": false
+      }
+     ],
+     "rules": []
+    }
+   }
+  }
+ },
+ {
+  "id": "ea399e51-7048-4841-9721-45ae3b804769",
+  "name": "PROJECT KMV 2.0 - CUSTOMERS",
+  "url": "https://app.smartsheet.com/dynamicview/views/ea399e51-7048-4841-9721-45ae3b804769",
+  "source": {
+   "type": "SHEET",
+   "id": 1979884168761220,
+   "name": "PROJECT KMV 2.0 (Prototype)"
+  },
+  "shares": [
+   {
+    "level": "OWNER",
+    "person": true
+   },
+   {
+    "level": "USER",
+    "group": "DV Permit Team"
+   }
+  ],
+  "readable": {
+   "user_column": "Client Access",
+   "sheet_filter_id": null,
+   "new_rows": false,
+   "comments": {
+    "show": true,
+    "add": false,
+    "notify": "SOURCE_SHEET"
+   },
+   "attachments": {
+    "show": false,
+    "add": false
+   },
+   "export_csv": true,
+   "table": [
+    "Tracking Project",
+    "Project Name",
+    "Date Received",
+    "Permit Approved",
+    "Permit Expires",
+    "Project Status",
+    "Agency",
+    "Permit #",
+    "Obs"
+   ],
+   "panel": [],
+   "rules": []
+  },
+  "raw": {
+   "create": {
+    "name": "PROJECT KMV 2.0 - CUSTOMERS",
+    "viewSourceType": "SHEET",
+    "viewSourceId": 1979884168761220
+   },
+   "put": {
+    "name": "PROJECT KMV 2.0 - CUSTOMERS",
+    "config": {
+     "displayComments": true,
+     "canAddComments": false,
+     "displayAttachments": false,
+     "canAddAttachments": false,
+     "commentNotificationTarget": "SOURCE_SHEET",
+     "displayedFields": [
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 0,
+       "columnId": 8681529328570244
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 1,
+       "columnId": 5022354631331716
+      },
+      {
+       "type": "DATE",
+       "ordinal": 2,
+       "columnId": 8400054351859588
+      },
+      {
+       "type": "DATE",
+       "ordinal": 3,
+       "columnId": 6676020119506820
+      },
+      {
+       "type": "DATE",
+       "ordinal": 4,
+       "columnId": 8927819933192068
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 5,
+       "columnId": 6816757607862148
+      },
+      {
+       "type": "PICKLIST",
+       "ordinal": 6,
+       "columnId": 3439057887334276
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 7,
+       "columnId": 6253807654440836
+      },
+      {
+       "type": "TEXT_NUMBER",
+       "ordinal": 8,
+       "columnId": 4002007840755588
+      }
+     ],
+     "canDownload": true,
+     "userColumnId": 3896454724489092
+    },
+    "form": {
+     "fields": [],
+     "rules": []
+    }
+   }
+  }
+ }
+]
