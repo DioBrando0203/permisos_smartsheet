@@ -274,6 +274,13 @@ Carpeta `Pruebas/Producto/PROJECT KMV 2.0 - Prototype` (prototipo; todo en Prueb
   - `INSTRUCCIONES_PROYECTO.md`: el texto para pegar en la configuración del proyecto.
   - `00_LEEME_KMV_2.0.md`: el estado vigente (LC-xx), que manda sobre los demás archivos.
   - Se copian a `Share` con los docs de la 2.0, numerados del 00 al 10.
+- K2-111 (2026-12-16, pedido del usuario: "borraremos todas excepto las 2"): quedan sólo dos Dynamic Views, `PROJECT KMV 2.0 - DESIGN` y `PROJECT KMV 2.0 - PERMITS TEAM`.
+  - Borradas: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `MOT & PACKAGES`, `RECORDS`, `BILLING`, `DESIGN TICKETS` y `CUSTOMERS`.
+  - Antes de borrarlas se documentó cada una al detalle y se guardó su configuración exacta, para poder rearmarlas (`vistas_anteriores/kmv_2_0_estado_2026-12-16.md` VA-80 a VA-92 y `respaldo_2026-12-16.json`).
+  - Hojas, servicio y datos sin cambios: la maestra sigue con 79 columnas.
+  - Pendiente del usuario (AUTOMATIZACIONES AU-88c):
+    - 14 avisos encendidos enlazan vistas borradas: apagarlos, quitarles el enlace o apuntarlos a otra cosa.
+    - Por dónde trabajan ahora la coordinación y los equipos que perdieron su vista: la hoja directa, compartiéndola, o una vista nueva.
 
 ## Mi opinión (Claude)
 

@@ -1701,3 +1701,16 @@ Estado: hecho, sólo lectura; nada borrado ni cambiado.
 Pedido del usuario: documentar cómo está todo antes de borrar casi todas las vistas (dejaría probablemente las de diseño y de permisos) y darle opciones.
 Hecho: con `herramientas/smartsheet_ui` se leyeron `config`, `form` y accesos de las 10 vistas. El respaldo exacto está en `vistas_anteriores/respaldo_2026-12-16.json`, sin correos (comprobado: ningún `@`). La descripción legible está en `vistas_anteriores/kmv_2_0_estado_2026-12-16.md`, con los avisos que enlazan cada vista según AUTOMATIZACIONES (2026-12-01).
 Pendiente del usuario: qué vistas se quedan y si se borran o se archivan. Antes de borrar: volver a buscar en vivo qué automatizaciones y dashboards enlazan cada vista (PW-16) y decidir qué pasa con esos avisos.
+
+## 2026-12-16 00:33 -05:00 Borradas 8 vistas de la 2.0; quedan DESIGN y PERMITS TEAM (K2-111)
+
+Estado: hecho; los avisos con enlace roto esperan decisión del usuario.
+Pedido del usuario: "borraremos todas excepto las 2" (las de diseño y permisos) y "recuerda documentar o tener un documento que recuerde todas las DV como estaban configuradas a detalle".
+Antes de borrar:
+- Configuración de las 10 vistas documentada y respaldada (entrada anterior, VA-80 a VA-92).
+- Enlaces buscados por API, sólo lectura, con un script temporal fuera del repo que no imprime el token: reglas de automatización de las 35 hojas de Pruebas y los 66 dashboards visibles. Ningún dashboard las enlaza; 18 avisos encendidos llevan enlace a una vista.
+Hecho: borradas con `Delete View`, comprobando el nombre en pantalla antes de cada una: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `MOT & PACKAGES`, `RECORDS`, `BILLING`, `DESIGN TICKETS` y `CUSTOMERS`.
+Evidencia: lista releída con `dv_list.js`: quedan sólo `PROJECT KMV 2.0 - DESIGN` (grupo `DV Designers`) y `PROJECT KMV 2.0 - PERMITS TEAM` (grupo `DV Permit Team`). Hojas, automatizaciones y servicio sin cambios; maestra con 79 columnas.
+Efectos: 14 avisos encendidos quedaron con el enlace a una vista borrada (AU-88c). Perdieron el acceso 3 personas de `MOT & PACKAGES`, y 1 persona y el grupo `DV Permit Team` en `RECORDS` y `CUSTOMERS`.
+Docs: VISTAS VK-00w3 y nota de estado; `vistas_anteriores` README VA-08d y estado VA-80 a VA-89; AUTOMATIZACIONES AU-88c; RESUMEN AR-90; KMV_2.0 K2-111; mapa HOJAS_Y_PIEZAS; chatgpt LC-15 y LC-34; PLAYWRIGHT PW-35. Las copias de `Share` no están en este equipo: hay que ponerlas al día desde el equipo Linux.
+Pendiente del usuario: qué hacer con los 14 avisos y por dónde trabajan ahora la coordinación y los equipos que perdieron su vista.

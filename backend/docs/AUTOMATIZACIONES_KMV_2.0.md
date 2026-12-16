@@ -120,6 +120,21 @@ Prioridad de cada una: obligatoria (sin ella se pierde algo que hoy existe), rec
   - Accesos: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `DESIGN`, `PERMITS TEAM`, `BILLING` y `DESIGN TICKETS` sólo los tiene el dueño. `MOT & PACKAGES` tiene 2 personas, `RECORDS` 2 personas y un grupo, y `CUSTOMERS` 1 persona y un grupo. Quien reciba un aviso de una vista no compartida con él verá el enlace, pero no podrá abrirla.
   - Con los datos de prueba, `Client | Status Update` le escribe a las personas de `Client Access` de `CC-Crown Castle` y `BS-Blue Stream`. Son cuentas internas de la empresa, que también están en `Permitting Team`, no del cliente; igual les llegaría cada cambio de estado de prueba.
   - Los avisos por celda de contacto también les llegan a otras personas asignadas en las filas de prueba, no sólo al usuario: diseñadores, equipo de permisos y `Records Owner`.
+- AU-88c (2026-12-16; leído por API antes de borrar las vistas, sólo lectura: 35 hojas de Pruebas y 66 dashboards):
+  - Las vistas: el usuario dejó sólo `DESIGN` y `PERMITS TEAM` (`KMV_2.0.md` K2-111).
+  - Ningún dashboard enlazaba una vista. 18 avisos encendidos llevan enlace a una vista.
+  - Siguen bien (enlazan una vista que se queda):
+    - `DV | New Project` y `DV | New Project (ID assigned)`: `DESIGN`.
+    - `Alert | Permit Needs Revision`: `DESIGN`.
+    - `DV | New Task Permitting Team`: `PERMITS TEAM`.
+  - Quedaron con el enlace a una vista borrada, todos encendidos (14):
+    - Maestra: `DV | Project Needs Designer`, `AUTO | QC ALERT` y `Alert | QC overdue` (`DESIGN COORDINATION`); `Client | Status Update` (`CUSTOMERS`).
+    - `Permits`: `Alert | Permit Expiring`, sólo en el correo a la coordinación (`PERMITS`); el del equipo sigue con `PERMITS TEAM`.
+    - `MOT & Packages`: `DV | New Package`, `DV | New MOT`, `Alert | MOT Needs QC` y `Alert | MOT Design Completed`.
+    - `Records Requests`: `DV | New Records Request` y `Alert | Records Reminder`.
+    - `Billing`: `Alert | Ready to send invoice` y `Alert | Sent without payment (weekly)`.
+    - `Design Tickets`: `DV | New Design Ticket`.
+  - No se tocaron. Qué hacer con ellos lo decide el usuario: apagarlos, quitarles el enlace o apuntarlos a otra cosa.
 
 ## Maestra `PROJECT KMV 2.0 (Prototype)`
 

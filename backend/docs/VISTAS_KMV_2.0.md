@@ -2,6 +2,8 @@
 
 Guía para armar las vistas de cada equipo. Los nombres de pestañas y opciones son los de la pantalla de configuración de Dynamic View (`Settings`). Regla única (decisión del usuario, 2026-11-17 15:27): todas las vistas van directo sobre su hoja; no se usa ningún reporte. Reglas del servicio en SPEC-B20 y PEN-54.
 
+Estado 2026-12-16 (VK-00w3): quedan sólo `PROJECT KMV 2.0 - DESIGN` (sección 2) y `PROJECT KMV 2.0 - PERMITS TEAM` (sección 3). Las otras ocho se borraron por decisión del usuario. Sus secciones de esta guía quedan como referencia para rearmarlas; la configuración exacta que tenían está en `vistas_anteriores/kmv_2_0_estado_2026-12-16.md` (VA-80 a VA-92) y en `vistas_anteriores/respaldo_2026-12-16.json`.
+
 ## Dónde va cada vista
 
 - VK-00a: `PROJECT KMV 2.0 - PROJECTS` (coordinación, crea proyectos): hoja `PROJECT KMV 2.0 (Prototype)` con el filtro compartido `Projects`.
@@ -51,6 +53,10 @@ Guía para armar las vistas de cada equipo. Los nombres de pestañas y opciones 
   - `DESIGN`: sigue sobre el reporte `KMV 2.0 | Design Projects`, no sobre la maestra (VK-00c). Tabla y panel como VK-22 y VK-23; sin la regla opcional `Footage` (VK-24); comentarios visibles sin poder agregar (VK-09b, en pausa).
   - Cambios en los accesos desde el 2026-12-01 (AU-88b): `DESIGN` está compartida con el grupo `DV Designers` y `PERMITS TEAM` con el grupo `DV Permit Team`; `MOT & PACKAGES` pasó de 1 a 3 personas además del dueño. Sin cambios: `RECORDS` (1 persona y el grupo `DV Permit Team`) y `CUSTOMERS` (el grupo `DV Permit Team`). Sólo las tiene el dueño: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `BILLING` y `DESIGN TICKETS`.
   - Las columnas de más y el nuevo orden en `PROJECTS`, `PERMITS` y `MOT & PACKAGES`, y los accesos nuevos, los puso el usuario (confirmado el 2026-12-16: "todo lo nuevo lo puse yo"). Las columnas ya están en VK-12, VK-17 y VK-32.
+- VK-00w3 (2026-12-16, pedido del usuario: "borraremos todas excepto las 2"): se borraron ocho vistas: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `MOT & PACKAGES`, `RECORDS`, `BILLING`, `DESIGN TICKETS` y `CUSTOMERS`.
+  - Antes de borrar, cada una quedó documentada al detalle, con su configuración exacta (`vistas_anteriores/` VA-80 a VA-92). También se buscó qué la enlazaba: ningún dashboard, y 14 avisos encendidos que quedaron con el enlace roto (`AUTOMATIZACIONES_KMV_2.0.md` AU-88c).
+  - Cada una se borró en la pantalla de ajustes (`Delete View`), después de comprobar su nombre. La lista releída tiene sólo `DESIGN` y `PERMITS TEAM`, sin cambios.
+  - Las personas y grupos que tenían acceso a las borradas lo perdieron: 3 personas en `MOT & PACKAGES`, y 1 persona y el grupo `DV Permit Team` en `RECORDS` y `CUSTOMERS` (ese grupo sigue entrando a `PERMITS TEAM`).
 - VK-00i: sobre una hoja, la vista ve al instante cualquier columna nueva; sobre un reporte habría que agregarla al reporte a mano (la API no edita reportes). Por eso ninguna vista usa reporte.
 
 ## Por qué casi todas van sobre su hoja

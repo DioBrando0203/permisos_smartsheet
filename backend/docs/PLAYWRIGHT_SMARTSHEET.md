@@ -44,3 +44,4 @@ Estado 2026-11-23. Cómo se revisaron y configuraron en noviembre de 2026 las Dy
 - PW-32: documentación y borrado de las vistas de prueba anteriores (`vistas_anteriores/`).
 - PW-33: evaluación del consumo de API en `API Insights` (K2-96).
 - PW-34: las automatizaciones no se hicieron con el navegador sino con el conector de Smartsheet de la IA (`create_workflow`, `update_workflow`), que sí las crea por API (`AUTOMATIZACIONES_KMV_2.0.md` AU-84).
+- PW-35 (2026-12-16): respaldo completo de las 10 vistas de la 2.0 (`config` y `form` exactos, sin correos) y borrado de ocho con `Delete View`, comprobando el nombre en pantalla antes de cada una (`vistas_anteriores/` VA-80 a VA-92). Los enlaces en avisos y dashboards se buscaron por API: `GET /sheets/{id}/automationrules` en las hojas de Pruebas y `GET /sights/{id}` en los dashboards, buscando `dynamicview/views/<id>`. La primera también devuelve los flujos creados con el conector.

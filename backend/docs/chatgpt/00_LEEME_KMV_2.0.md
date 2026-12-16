@@ -1,6 +1,6 @@
 # KMV 2.0: contexto vigente para el proyecto de ChatGPT (LC-xx)
 
-Estado al 2026-12-01. Este archivo resume lo que existe hoy y manda sobre los demás archivos del proyecto: si otro dice algo distinto, vale este y, después, el dato con fecha más reciente. Las personas se nombran por su rol, nunca por su nombre. Los IDs entre paréntesis (K2-xx, MP-xx, VK-xx, AU-xx, DB-xx, RW-xx) remiten al archivo donde está el detalle.
+Estado al 2026-12-01; vistas al 2026-12-16 (LC-15, LC-34). Este archivo resume lo que existe hoy y manda sobre los demás archivos del proyecto: si otro dice algo distinto, vale este y, después, el dato con fecha más reciente. Las personas se nombran por su rol, nunca por su nombre. Los IDs entre paréntesis (K2-xx, MP-xx, VK-xx, AU-xx, DB-xx, RW-xx) remiten al archivo donde está el detalle.
 
 ## Qué es
 
@@ -24,17 +24,10 @@ Estado al 2026-12-01. Este archivo resume lo que existe hoy y manda sobre los de
   - `Project Status List` (`6541648290074500`): estado, fase y si cierra el proyecto.
   - `Contact List` (`8285254227021700`): personas, equipos y si están activas; de aquí salen las listas de `Designers`, `Permitting Team`, `Records Owner` y `DT Owner`.
 - LC-14: reporte en uso: `KMV 2.0 | Design Projects` (`3039907867217796`), base de la vista de diseño. Los demás reportes se borraron el 2026-11-25 (K2-104).
-- LC-15: vistas (enlace `https://app.smartsheet.com/dynamicview/views/<id>`, VK-00w):
-  - `PROJECT KMV 2.0 - PROJECTS` (`9141993d-83a6-4d81-bdb6-f1cb96d5fb49`): coordinación de proyectos, crea proyectos.
-  - `PROJECT KMV 2.0 - PERMITS` (`ee083077-60d7-4c87-ad90-6efe3dd45327`): coordinación de proyectos, crea trámites.
-  - `PROJECT KMV 2.0 - DESIGN COORDINATION` (`528b4eea-d54d-47a4-ad8f-330ffb27d0f9`): coordinación de diseño, asigna diseñadores.
-  - `PROJECT KMV 2.0 - DESIGN` (`3c643074-3b7d-4d97-a03a-683b7d1ccdab`): diseñadores, cada uno lo suyo.
-  - `PROJECT KMV 2.0 - PERMITS TEAM` (`1535739e-1eda-43c3-9ffa-4a2498306dd9`): equipo de permisos.
-  - `PROJECT KMV 2.0 - MOT & PACKAGES` (`59309a5c-a33f-4b68-8464-bcdfe765fe26`): persona de MOT y paquetes.
-  - `PROJECT KMV 2.0 - RECORDS` (`b53989d4-0e44-4aab-8bc3-a8e763aab856`): equipo de Records.
-  - `PROJECT KMV 2.0 - BILLING` (`9b0a278a-354e-4094-912a-86a3bebb0c6b`): facturación.
-  - `PROJECT KMV 2.0 - DESIGN TICKETS` (`4ddedf77-4834-45af-9aef-7a7e9d45a712`): responsables de Design Ticket.
-  - `PROJECT KMV 2.0 - CUSTOMERS` (`ea399e51-7048-4841-9721-45ae3b804769`): cada cliente ve sus proyectos; sólo lectura.
+- LC-15: vistas (enlace `https://app.smartsheet.com/dynamicview/views/<id>`). Desde el 2026-12-16 quedan sólo dos (K2-111):
+  - `PROJECT KMV 2.0 - DESIGN` (`3c643074-3b7d-4d97-a03a-683b7d1ccdab`): diseñadores, cada uno lo suyo. Compartida con el grupo `DV Designers`.
+  - `PROJECT KMV 2.0 - PERMITS TEAM` (`1535739e-1eda-43c3-9ffa-4a2498306dd9`): equipo de permisos. Compartida con el grupo `DV Permit Team`.
+  - Borradas el 2026-12-16 por decisión del usuario: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `MOT & PACKAGES`, `RECORDS`, `BILLING`, `DESIGN TICKETS` y `CUSTOMERS`. Su configuración completa está en `vistas_anteriores/kmv_2_0_estado_2026-12-16.md` (VA-80 a VA-92).
 - LC-16: métricas 2026 (carpeta `Dashboards/2026`, `200081212237700`): hojas `KMV 2.0 Metrics 2026 - Customers`, `Months`, `Counties`, `Categories` y `People`, con fórmulas entre hojas (DB-11). Copias de lectura de los dashboards de producción, con prefijo `REF |`, en `Dashboards/Reference - Production copies` (`4281468374542212`, DB-02).
 
 ## Quién hace qué
@@ -56,7 +49,7 @@ Estado al 2026-12-01. Este archivo resume lo que existe hoy y manda sobre los de
 - LC-33: automatizaciones: las 28 de las seis hojas, encendidas desde el 2026-12-01 (AU-88b).
   - Cada aviso enlaza la vista de quien lo recibe. Los dos avisos de QC, que van al ingeniero y a la coordinación de diseño, enlazan `DESIGN COORDINATION` desde el 2026-12-01.
   - Casi todas las vistas sólo las tiene el dueño: quien recibe un aviso no la puede abrir hasta que se le comparta.
-- LC-34: vistas: las 10 armadas. Con quién se comparte cada una lo decide el usuario; falta compartir `DESIGN COORDINATION` con la coordinación de diseño.
+- LC-34: vistas: desde el 2026-12-16 quedan sólo `DESIGN` y `PERMITS TEAM` (LC-15). 14 avisos encendidos enlazan vistas borradas, y qué hacer con ellos lo decide el usuario (AU-88c). Lo que dicen LC-20 a LC-25 y LC-33 sobre las vistas borradas describe cómo era antes de esa fecha.
 - LC-35: dashboards: las hojas de métricas 2026 están hechas y comprobadas. Los dashboards en sí y un `HUB 2.0` están pendientes (DB-30). Para 2027 se corre el mismo script con la maestra nueva (DB-20).
 - LC-36: datos de prueba: en la maestra quedan los proyectos `KMV-26-0001` y `KMV-26-0002`. Hay filas de equipo huérfanas, de filas de prueba borradas en la maestra: `Permits` 4, `MOT & Packages` 4, Records 4, `Billing` 13 y `Design Tickets` 2. Inflan las métricas de Records y facturación (DB-31).
 
