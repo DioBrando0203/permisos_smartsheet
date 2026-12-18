@@ -1678,6 +1678,33 @@ Corregido:
 - AUTOMATIZACIONES AU-17: encendida el 2026-12-01.
 Para el usuario: vistas sin compartir, así que los avisos llevan enlaces que quien los recibe no puede abrir; avisos de filas de prueba que les llegan a personas reales; AR-04 (sólo avisos de asignación en MOT) frente a AU-34 y AU-36 encendidas; a quién va AU-36.
 
+## 2026-12-09 12:15 -05:00 Consumo de API sin uso del prototipo: 381 556 llamadas en 30 días (K2-111)
+
+Estado: analizado; propuesta pendiente de la decisión del usuario.
+Pedido del usuario: revisar Share/Info: CSV y captura de Admin Center > API, sin trabajo en el prototipo en 8 días.
+Evidencia (sólo lectura):
+- CSV: 360 635 llamadas del procesador a las hojas del prototipo, todas GET; sin escrituras desde el 2026-12-02.
+- Registro de Railway (16:51 a 17:14 UTC): unas 22 llamadas por minuto en reposo. El ciclo completo corre cada 60 s aunque nada cambie, y el ID Manager relee la maestra cada vez (monitor.py, _wait).
+Docs: KMV_2.0.md K2-111.
+
+## 2026-12-09 12:57 -05:00 Menos llamadas en reposo: ID Manager con versión, Obs liviano y horario de descanso (K2-111, SPEC-B21 CA-06 a CA-08)
+
+Estado: hecho en código y probado; falta el push del usuario y medir en Railway.
+Pedido del usuario: "dale", después de la propuesta de K2-111. Preguntas: si interrumpe algo (no: Railway cambia de versión con el bloqueo de DP-05) y si en horario de trabajo va igual de rápido (sí).
+Consulta previa: si la API se cobra aparte. No: viene con el plan Business o Enterprise y sólo tiene un límite de 300 por minuto por token. Fuentes oficiales:
+- help.smartsheet.com/articles/1072100-smartsheet-api-faqs
+- developers.smartsheet.com/api/smartsheet/introduction
+- developers.smartsheet.com/api/smartsheet/guides/advanced-topics/scalability-options
+- help.smartsheet.com/articles/2483686-view-api-users-and-usage-data
+Ninguna menciona cobro por llamada.
+Hecho:
+- monitor.py: el ID Manager se salta con la misma versión de la maestra; corre si la pasada anterior escribió o falló, sin versión, o cada IDS_MONITOR_FORCE_SECONDS (600). Las versiones entre ciclos se comparten con los pasos (VersionBoard).
+- quiet.py (nuevo): horario de descanso (20-7 y domingos, America/Lima). Sin cambios recientes, consulta cada 120 s y ciclo cada 300 s; con un cambio, ritmo normal.
+- obs/sync.py: lee primero sólo las conversaciones; workspace, columnas y filas sólo si hay un comentario nuevo. Los de filas borradas quedan en memoria y no se releen.
+- config.py, main.py y .env.example: variables nuevas con valores por defecto, sin cambios en Railway.
+Evidencia: pytest 238 pasan (8 nuevas en test_ids_monitor, test_quiet_hours y test_obs_sync); ruff check y ruff format --check sin errores.
+Docs: SPEC-B21 (CA-06 a CA-08, CA-B21-08 a 10); KMV_2.0 K2-111; mapa MP-72 a MP-74; DESPLIEGUE RW-13b y RW-16; LEEME de ChatGPT LC-32.
+
 ## 2026-12-15 23:57 -05:00 Revisión en vivo de las Dynamic Views (VK-00w2)
 
 Estado: hecho, sólo lectura; nada cambiado en Smartsheet.
@@ -1702,7 +1729,7 @@ Pedido del usuario: documentar cómo está todo antes de borrar casi todas las v
 Hecho: con `herramientas/smartsheet_ui` se leyeron `config`, `form` y accesos de las 10 vistas. El respaldo exacto está en `vistas_anteriores/respaldo_2026-12-16.json`, sin correos (comprobado: ningún `@`). La descripción legible está en `vistas_anteriores/kmv_2_0_estado_2026-12-16.md`, con los avisos que enlazan cada vista según AUTOMATIZACIONES (2026-12-01).
 Pendiente del usuario: qué vistas se quedan y si se borran o se archivan. Antes de borrar: volver a buscar en vivo qué automatizaciones y dashboards enlazan cada vista (PW-16) y decidir qué pasa con esos avisos.
 
-## 2026-12-16 00:33 -05:00 Borradas 8 vistas de la 2.0; quedan DESIGN y PERMITS TEAM (K2-111)
+## 2026-12-16 00:33 -05:00 Borradas 8 vistas de la 2.0; quedan DESIGN y PERMITS TEAM (K2-112)
 
 Estado: hecho; los avisos con enlace roto esperan decisión del usuario.
 Pedido del usuario: "borraremos todas excepto las 2" (las de diseño y permisos) y "recuerda documentar o tener un documento que recuerde todas las DV como estaban configuradas a detalle".
@@ -1712,6 +1739,17 @@ Antes de borrar:
 Hecho: borradas con `Delete View`, comprobando el nombre en pantalla antes de cada una: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `MOT & PACKAGES`, `RECORDS`, `BILLING`, `DESIGN TICKETS` y `CUSTOMERS`.
 Evidencia: lista releída con `dv_list.js`: quedan sólo `PROJECT KMV 2.0 - DESIGN` (grupo `DV Designers`) y `PROJECT KMV 2.0 - PERMITS TEAM` (grupo `DV Permit Team`). Hojas, automatizaciones y servicio sin cambios; maestra con 79 columnas.
 Efectos: 14 avisos encendidos quedaron con el enlace a una vista borrada (AU-88c). Perdieron el acceso 3 personas de `MOT & PACKAGES`, y 1 persona y el grupo `DV Permit Team` en `RECORDS` y `CUSTOMERS`.
-Docs: VISTAS VK-00w3 y nota de estado; `vistas_anteriores` README VA-08d y estado VA-80 a VA-89; AUTOMATIZACIONES AU-88c; RESUMEN AR-90; KMV_2.0 K2-111; mapa HOJAS_Y_PIEZAS; chatgpt LC-15 y LC-34; PLAYWRIGHT PW-35. Las copias de `Share` no están en este equipo: hay que ponerlas al día desde el equipo Linux.
+Docs: VISTAS VK-00w3 y nota de estado; `vistas_anteriores` README VA-08d y estado VA-80 a VA-89; AUTOMATIZACIONES AU-88c; RESUMEN AR-90; KMV_2.0 K2-112; mapa HOJAS_Y_PIEZAS; chatgpt LC-15 y LC-34; PLAYWRIGHT PW-35. Las copias de `Share` no están en este equipo: hay que ponerlas al día desde el equipo Linux.
 Pendiente del usuario: qué hacer con los 14 avisos y por dónde trabajan ahora la coordinación y los equipos que perdieron su vista.
-Decisión del usuario (2026-12-16): los 14 avisos se dejan como están por ahora, mientras esté documentado (AU-88c, K2-111).
+Decisión del usuario (2026-12-16): los 14 avisos se dejan como están por ahora, mientras esté documentado (AU-88c, K2-112).
+
+## 2026-12-18 01:23 -05:00 Integrados los commits de la otra máquina (1a57c7d y 13b5a18); el borrado de vistas pasa a K2-112
+
+Estado: hecho; falta el push del usuario.
+Contexto: el usuario hizo pull con 6 commits locales sin subir (e748f04 del 2026-12-02 y los cinco del 2026-12-15 y 16). La otra máquina había subido dos del 2026-12-09 (consumo de API en reposo y horario de descanso, K2-111). El merge quedó con conflictos en `KMV_2.0.md` y en la bitácora.
+Hecho:
+- `KMV_2.0.md`: queda K2-111 de la otra máquina (2026-12-09). El borrado de vistas, que también se había numerado K2-111, pasa a K2-112.
+- Bitácora: entradas en orden de fecha; en las del borrado de vistas, K2-111 pasa a K2-112.
+- Referencias al borrado de vistas renumeradas: AUTOMATIZACIONES AU-88c, chatgpt LC-15 y mapa HOJAS_Y_PIEZAS. Las demás K2-111 (DESPLIEGUE, SPEC-B21, LC-32) son de la otra máquina y siguen igual.
+- El resto se combinó solo, incluido el código de la otra máquina, sin cambios de este lado.
+Evidencia: en el equipo Windows, pytest da 170 pasan y 68 omitidas (piden PostgreSQL 18 local); ruff check y ruff format --check sin errores. Railway no redespliega con este push, porque de este lado sólo cambian docs (DESPLIEGUE, ajustes del servicio).

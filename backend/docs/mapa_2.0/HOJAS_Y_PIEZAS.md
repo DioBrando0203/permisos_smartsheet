@@ -30,7 +30,7 @@ Todas llevan los datos del proyecto copiados y bloqueados, `Linked Tracking` y u
 
 ## Vistas (Dynamic Views) de la 2.0
 
-Desde el 2026-12-16 quedan sólo dos, por decisión del usuario: `DESIGN` (MP-42, compartida con el grupo `DV Designers`) y `PERMITS TEAM` (MP-43, con el grupo `DV Permit Team`). Las otras ocho se borraron, y su configuración completa quedó en `../vistas_anteriores/kmv_2_0_estado_2026-12-16.md` (VA-80 a VA-92). Lo que sigue describe cómo eran las diez (`../KMV_2.0.md` K2-111).
+Desde el 2026-12-16 quedan sólo dos, por decisión del usuario: `DESIGN` (MP-42, compartida con el grupo `DV Designers`) y `PERMITS TEAM` (MP-43, con el grupo `DV Permit Team`). Las otras ocho se borraron, y su configuración completa quedó en `../vistas_anteriores/kmv_2_0_estado_2026-12-16.md` (VA-80 a VA-92). Lo que sigue describe cómo eran las diez (`../KMV_2.0.md` K2-112).
 
 - MP-40: `PROJECT KMV 2.0 - PROJECTS` (maestra, filtro `Projects`): la coordinadora crea y edita proyectos. Sin restricción por usuario; permite agregar filas.
 - MP-41: `PROJECT KMV 2.0 - PERMITS` (maestra, filtro `Permits`): la coordinadora crea trámites con `Parent Project` y `Agency`; permite agregar filas.

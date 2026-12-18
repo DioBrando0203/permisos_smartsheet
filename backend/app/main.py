@@ -17,6 +17,7 @@ from app.core.middleware import OriginMiddleware
 from app.services.catalog_sync import catalog_hook
 from app.services.childsheets.sync import child_hooks
 from app.services.ids.monitor import IdlePolling, IdMonitor
+from app.services.ids.quiet import parse_quiet
 from app.services.ids.runtime import assign_factory
 from app.services.obs.sync import obs_hook
 from app.services.step_gate import VersionBoard
@@ -49,6 +50,15 @@ def create_app(
         customer_change=settings.ids_customer_change_enabled,
         child_syncs=child_hooks(settings, services.client, board),
         idle=idle,
+        board=board,
+        force_seconds=settings.ids_monitor_force_seconds,
+        quiet=parse_quiet(
+            settings.ids_monitor_quiet_hours,
+            settings.ids_monitor_quiet_days,
+            settings.ids_monitor_timezone,
+            settings.ids_monitor_quiet_poll_seconds,
+            settings.ids_monitor_quiet_interval_seconds,
+        ),
     )
 
     @asynccontextmanager

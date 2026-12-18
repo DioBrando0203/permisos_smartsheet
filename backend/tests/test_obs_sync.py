@@ -41,6 +41,7 @@ class FakeComments:
         self.puts: list[tuple[int, str]] = []
         self.posts: list[tuple[int, str]] = []
         self.put_failures: list[str] = []
+        self.requests: list[str] = []
         self.next_id = 9000
 
     def comment(self, row: int | None, text: str, when: str) -> None:
@@ -56,6 +57,7 @@ class FakeComments:
 
     def handle(self, request: httpx.Request) -> httpx.Response:
         rest = re.fullmatch(rf"/2\.0/sheets/{SHEET}(/.*)?", request.url.path).group(1) or ""
+        self.requests.append(f"{request.method} {rest or '/'}")
         if rest == "/columns":
             data = [
                 {"id": [OBS, OTHER][i], "title": t, "index": i} for i, t in enumerate(self.columns)
@@ -247,4 +249,34 @@ async def test_comments_of_deleted_rows_are_ignored(fake, database) -> None:
     counts = await sync.run()
     assert counts["rows"] == 1 and counts["errors"] == 0 and counts["waiting_rows"] == 0
     assert fake.obs[2] == "11.12 - a" and 77 not in fake.obs
+    await client.aclose()
+
+
+async def test_idle_pass_only_reads_discussions(fake, database) -> None:
+    """SPEC-B21 CA-07: sin comentarios nuevos no se leen workspace, columnas ni filas."""
+    client = SmartsheetClient(make_settings())
+    sync = _sync(client, database)
+    await sync.run()
+    assert fake.requests == ["GET /discussions"]
+    fake.comment(1, "Sent the app.", "2026-11-12T17:38:00Z")
+    assert (await sync.run())["rows"] == 1  # con un comentario nuevo, la pasada completa
+    fake.requests.clear()
+    await sync.run()
+    assert fake.requests == ["GET /discussions"]
+    await client.aclose()
+
+
+async def test_comments_of_deleted_rows_are_not_reread(fake, database) -> None:
+    """SPEC-B21 CA-07: la API sigue listando conversaciones de filas borradas (OB-14)."""
+    fake.comment(99, "On a deleted row.", "2026-11-12T17:38:00Z")
+    client = SmartsheetClient(make_settings())
+    sync = _sync(client, database)
+    assert (await sync.run())["rows"] == 0
+    assert "GET /columns" in fake.requests  # la primera vez se comprueba que la fila no está
+    fake.requests.clear()
+    assert (await sync.run())["rows"] == 0
+    assert fake.requests == ["GET /discussions"]
+    assert _recorded(database) == 0
+    fake.comment(2, "Permit approved.", "2026-11-13T15:00:00Z")
+    assert (await sync.run())["rows"] == 1
     await client.aclose()

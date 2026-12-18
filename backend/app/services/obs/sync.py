@@ -70,6 +70,9 @@ class ObsSync:
         self.clock = clock
         self.last: dict | None = None
         self._last_at: float | None = None
+        # Comentarios de filas que ya no existen: la API los sigue listando (OB-14). Se
+        # recuerdan en memoria para no releer columnas y filas en cada pasada (SPEC-B21 CA-07).
+        self._gone: set[str] = set()
 
     async def run(self) -> dict:
         """Una pasada por hoja configurada; entre pasadas espera al menos `interval` (OB-12)."""
@@ -87,9 +90,6 @@ class ObsSync:
     async def _sheet(self, sheet: str, counts: dict[str, int]) -> None:
         if not writes_allowed(self.settings):
             raise ValueError("Escritura deshabilitada por las barreras del servicio")
-        if await self.client.sheet_workspace_id(sheet) != PILOT_WORKSPACE:
-            raise ValueError("La hoja no pertenece al workspace Pruebas")
-        column = await self._column(sheet)
         entries = await self._entries(MasterRows(sheet))
         for source in self._mirrors(sheet):
             try:
@@ -98,10 +98,16 @@ class ObsSync:
                 # Bulkhead: una hoja de equipo con problemas no frena el Obs de la maestra.
                 logger.warning("obs: hoja %s sin leer (%s)", source.sheet, type(error).__name__)
                 counts["errors"] += 1
-        if entries:
-            # La API sigue listando conversaciones de filas borradas: sólo filas vigentes (OB-14).
-            existing = {row.id for row in await self.client.list_rows(sheet, [column])}
-            entries = [entry for entry in entries if entry.target in existing]
+        if not entries:
+            # Nada nuevo: sin leer workspace, columnas ni filas (SPEC-B21 CA-07).
+            return
+        if await self.client.sheet_workspace_id(sheet) != PILOT_WORKSPACE:
+            raise ValueError("La hoja no pertenece al workspace Pruebas")
+        column = await self._column(sheet)
+        # La API sigue listando conversaciones de filas borradas: sólo filas vigentes (OB-14).
+        existing = {row.id for row in await self.client.list_rows(sheet, [column])}
+        self._gone.update(entry.comment.id for entry in entries if entry.target not in existing)
+        entries = [entry for entry in entries if entry.target in existing]
         pending = by_target(entries)
         counts["waiting_rows"] += max(0, len(pending) - self.max_rows)
         for row_id, items in list(pending.items())[: self.max_rows]:
@@ -112,24 +118,28 @@ class ObsSync:
         return [MirrorRows(mirror) for mirror in self.mirrors] if sheet == pilot.PRESENTABLE else []
 
     async def _mirror_entries(self, source: MirrorRows) -> list[Entry]:
-        if await self.client.sheet_workspace_id(source.sheet) != PILOT_WORKSPACE:
+        """Comentarios de una hoja reflejo; su workspace se comprueba sólo si hay alguno nuevo."""
+        entries = await self._entries(source)
+        if entries and await self.client.sheet_workspace_id(source.sheet) != PILOT_WORKSPACE:
             raise ValueError("La hoja no pertenece al workspace Pruebas")
-        return await self._entries(source)
+        return entries
 
     async def _entries(self, source: Source) -> list[Entry]:
         """Comentarios nuevos de la hoja, cada uno con la fila de la maestra que lo recibe."""
         comments = await self.client.list_row_comments(source.sheet)
         done = await asyncio.to_thread(self.store.processed, source.sheet)
-        pending = pending_by_row(comments, done)
+        pending = pending_by_row([item for item in comments if item.id not in self._gone], done)
         if not pending:
             return []
         owners = await source.owners(self.client, set(pending))
-        return [
-            Entry(source.sheet, owners[row], item)
-            for row, items in pending.items()
-            if row in owners
-            for item in items
-        ]
+        entries = []
+        for row, items in pending.items():
+            if row not in owners:
+                # Fila borrada o sin fila de la maestra: no se vuelve a leer (CA-07).
+                self._gone.update(item.id for item in items)
+                continue
+            entries.extend(Entry(source.sheet, owners[row], item) for item in items)
+        return entries
 
     async def _column(self, sheet: str) -> str:
         title = self.settings.app_obs_column

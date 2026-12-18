@@ -24,7 +24,7 @@ Estado al 2026-12-01; vistas al 2026-12-16 (LC-15, LC-34). Este archivo resume l
   - `Project Status List` (`6541648290074500`): estado, fase y si cierra el proyecto.
   - `Contact List` (`8285254227021700`): personas, equipos y si están activas; de aquí salen las listas de `Designers`, `Permitting Team`, `Records Owner` y `DT Owner`.
 - LC-14: reporte en uso: `KMV 2.0 | Design Projects` (`3039907867217796`), base de la vista de diseño. Los demás reportes se borraron el 2026-11-25 (K2-104).
-- LC-15: vistas (enlace `https://app.smartsheet.com/dynamicview/views/<id>`). Desde el 2026-12-16 quedan sólo dos (K2-111):
+- LC-15: vistas (enlace `https://app.smartsheet.com/dynamicview/views/<id>`). Desde el 2026-12-16 quedan sólo dos (K2-112):
   - `PROJECT KMV 2.0 - DESIGN` (`3c643074-3b7d-4d97-a03a-683b7d1ccdab`): diseñadores, cada uno lo suyo. Compartida con el grupo `DV Designers`.
   - `PROJECT KMV 2.0 - PERMITS TEAM` (`1535739e-1eda-43c3-9ffa-4a2498306dd9`): equipo de permisos. Compartida con el grupo `DV Permit Team`.
   - Borradas el 2026-12-16 por decisión del usuario: `PROJECTS`, `PERMITS`, `DESIGN COORDINATION`, `MOT & PACKAGES`, `RECORDS`, `BILLING`, `DESIGN TICKETS` y `CUSTOMERS`. Su configuración completa está en `vistas_anteriores/kmv_2_0_estado_2026-12-16.md` (VA-80 a VA-92).
@@ -45,7 +45,7 @@ Estado al 2026-12-01; vistas al 2026-12-16 (LC-15, LC-34). Este archivo resume l
 
 - LC-30: procesador en Railway desde el 2026-11-24 (proyecto `KMV`, servicio más PostgreSQL). Tiene token propio de la misma cuenta. Sólo se redespliega con cambios de código. Costo medido: unos US$2 al mes, dentro de los US$5 del plan, con aviso de gasto a US$8. En la PC Linux quedó apagado: nunca dos procesadores, porque repetirían IDs (DESPLIEGUE_RAILWAY).
 - LC-31: encendidas en el servicio: IDs, herencia, `Permits`, `MOT & Packages`, Records, `Billing`, metraje, `Design Tickets`, `Obs` (maestra y `Permits`) y listas de asignación desde `Contact List` (desde el 2026-11-25).
-- LC-32: consumo de la API de Smartsheet: 300 llamadas por minuto por token. El servicio usa de 14 a 20 sin trabajo y se frena solo en 250 (MP-75).
+- LC-32: consumo de la API de Smartsheet: 300 llamadas por minuto por token, sin costo por llamada (incluida en el plan). El servicio se frena solo en 250. Sin trabajo usaba unas 22 por minuto. Desde el 2026-12-09 no relee la maestra si no cambió, y de noche y los domingos consulta más espaciado (K2-111, SPEC-B21 CA-06 a CA-08).
 - LC-33: automatizaciones: las 28 de las seis hojas, encendidas desde el 2026-12-01 (AU-88b).
   - Cada aviso enlaza la vista de quien lo recibe. Los dos avisos de QC, que van al ingeniero y a la coordinación de diseño, enlazan `DESIGN COORDINATION` desde el 2026-12-01.
   - Casi todas las vistas sólo las tiene el dueño: quien recibe un aviso no la puede abrir hasta que se le comparta.

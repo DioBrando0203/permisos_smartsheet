@@ -121,7 +121,7 @@ Prioridad de cada una: obligatoria (sin ella se pierde algo que hoy existe), rec
   - Con los datos de prueba, `Client | Status Update` le escribe a las personas de `Client Access` de `CC-Crown Castle` y `BS-Blue Stream`. Son cuentas internas de la empresa, que también están en `Permitting Team`, no del cliente; igual les llegaría cada cambio de estado de prueba.
   - Los avisos por celda de contacto también les llegan a otras personas asignadas en las filas de prueba, no sólo al usuario: diseñadores, equipo de permisos y `Records Owner`.
 - AU-88c (2026-12-16; leído por API antes de borrar las vistas, sólo lectura: 35 hojas de Pruebas y 66 dashboards):
-  - Las vistas: el usuario dejó sólo `DESIGN` y `PERMITS TEAM` (`KMV_2.0.md` K2-111).
+  - Las vistas: el usuario dejó sólo `DESIGN` y `PERMITS TEAM` (`KMV_2.0.md` K2-112).
   - Ningún dashboard enlazaba una vista. 18 avisos encendidos llevan enlace a una vista.
   - Siguen bien (enlazan una vista que se queda):
     - `DV | New Project` y `DV | New Project (ID assigned)`: `DESIGN`.

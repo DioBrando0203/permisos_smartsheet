@@ -46,6 +46,15 @@ class Settings(BaseSettings):
     # evita gastar llamadas mirando una hoja quieta (SPEC-B21 CA-05).
     ids_monitor_idle_after_seconds: int = 120
     ids_monitor_idle_poll_seconds: int = 30
+    # El ID Manager se salta si la maestra no cambió; corre igual cada tanto (SPEC-B21 CA-06).
+    ids_monitor_force_seconds: int = 600
+    # Horario de descanso (CA-08): de noche y los domingos, sin cambios, mira más espaciado.
+    # Horas `20-7` (vacío lo apaga) y días enteros `sun` o `sat,sun`, en `ids_monitor_timezone`.
+    ids_monitor_quiet_hours: str = "20-7"
+    ids_monitor_quiet_days: str = "sun"
+    ids_monitor_quiet_poll_seconds: int = 120
+    ids_monitor_quiet_interval_seconds: int = 300
+    ids_monitor_timezone: str = "America/Lima"
     ids_writes_enabled: bool = False
     ids_transition_approved: bool = False
     ids_approved_starts: str = "{}"
